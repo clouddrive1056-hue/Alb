@@ -1,0 +1,1126 @@
+<?xml version='1.0' encoding='utf-8'?>
+<tv generator-info-name="logo-epg-builder">
+  <channel id="humnews.pk">
+    <display-name>HUM News</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZ5fOIZBJ6PQuqk3a4JPgjL4fn3BQyVbHgV&amp;linkpassword=&amp;size=547x317&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="arynews.pk">
+    <display-name>ARY News</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZ2fOIZ2IFf6BdW8pLGc5L3Ije89FwXjGKy&amp;linkpassword=&amp;size=180x195&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="dunyanews.pk">
+    <display-name>Dunya News</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZ4WStZJ8GQMwnRJCBXAGhVb7KbzHC6IX87&amp;linkpassword=&amp;size=450x313&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="geonews.pk">
+    <display-name>Geo News</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZJYSwZiCFBsY6qyuudP7B8qVh36f0IqlX7&amp;linkpassword=undefined&amp;size=500x722&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="gnn.pk">
+    <display-name>GNN</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZLsStZuK8W1lpmiLkRPPiVwueKk5aLRnBk&amp;linkpassword=&amp;size=300x380&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="publicnews.pk">
+    <display-name>Public News</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZxF4tZEUscNF6qC0VNvpghNfUhkhCiscAV&amp;linkpassword=&amp;size=1640x720&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="92news.pk">
+    <display-name>92 News</display-name>
+    <display-name>ARY Zindagi</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZHsStZHrDS2CjfdDBvNasHTtRPD8orl3PX&amp;linkpassword=&amp;size=500x618&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="samaatv.pk">
+    <display-name>Saama News</display-name>
+    <icon src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFWtHDvb_VP3vb9d5u87ldojxZuy4f7zEXfxr8QK-ijQ&amp;s" />
+  </channel>
+  <channel id="expressnews.pk">
+    <display-name>Express News</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZbsStZ7TBIbet0NbubSyIRmvnwimtz0H77&amp;linkpassword=&amp;size=600x268&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="aajnews.pk">
+    <display-name>AAJ News</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZHkUIZOCX5UVgoguYIVDNmMzoJpmNX9Dqk&amp;linkpassword=&amp;size=884x1436&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="abbtaknews.pk">
+    <display-name>AbbTak News</display-name>
+    <icon src="https://mir-s3-cdn-cf.behance.net/projects/404/11271017.5481275fe1d26.png" />
+  </channel>
+  <channel id="newsone.pk">
+    <display-name>News One</display-name>
+    <icon src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwm0z6ZjTHIpX7jS4E618PBFawnJab4fy25w&amp;usqp=CAU" />
+  </channel>
+  <channel id="geotez.pk">
+    <display-name>Geo Tez</display-name>
+    <icon src="https://geotez.tv/assets/front/images/tez_logo.png" />
+  </channel>
+  <channel id="bolnews.pk">
+    <display-name>BOL News</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZQp4tZVAneAMPuNtYc9HoHxMzggQLQc3A7&amp;linkpassword=&amp;size=1080x1080&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="dawnnews.pk">
+    <display-name>Dawn News</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZ6F4tZLq1FRyQIHvbRwExnm2SNdbzgL7iV&amp;linkpassword=&amp;size=1080x1080&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="neonews.pk">
+    <display-name>NEO News</display-name>
+    <icon src="https://www.neonews.pk/uploads/theme/logo-1666868077.png" />
+  </channel>
+  <channel id="capitalnews.pk">
+    <display-name>Capital News</display-name>
+    <icon src="https://capitaltv.pk/assets/logo-md-901eec72.png" />
+  </channel>
+  <channel id="tvtoday.pk">
+    <display-name>TV Today</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZoF4tZOlFeBT6LVhFmIBRFW3IyUSbIBLt7&amp;linkpassword=&amp;size=456x443&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="gtv.pk">
+    <display-name>GTV</display-name>
+    <icon src="https://gtvnewshd.com/wp-content/uploads/2023/08/gtv-logo-new-120px-min.png" />
+  </channel>
+  <channel id="lahorenews.pk">
+    <display-name>Lahore News</display-name>
+    <icon src="https://img.onesignal.com/t/290fd5bb-e8a0-4711-9b46-e7ca6c036e45.png" />
+  </channel>
+  <channel id="lahorerung.pk">
+    <display-name>Lahore Rung</display-name>
+    <icon src="https://lahorerang.tv/uploads/theme/logo-1751881025.png" />
+  </channel>
+  <channel id="c42.pk">
+    <display-name>C42</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZQWStZHbsBDLUSYt0GT5g0dDDXKb9ntvKy&amp;linkpassword=&amp;size=345x140&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="24news.pk">
+    <display-name>24 News</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZikUIZiOSo3AEc0w7dfXCHvPFglHKrUzly&amp;linkpassword=&amp;size=200x221&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="timenews.pk">
+    <display-name>Time News</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZI7UIZLcbgechPjA4IaSIJBuFxI8Xrzsv7&amp;linkpassword=&amp;size=1248x664&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="sunonews.pk">
+    <display-name>Suno News</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZbkUIZq0PiLJTOjAhFqx2N0ahLHY3Nmlk7&amp;linkpassword=&amp;size=1076x879&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="aiknewspk.pk">
+    <display-name>Aik News PK</display-name>
+    <icon src="https://www.aiknewshd.tv/assets/img/aik-logo-en.png" />
+  </channel>
+  <channel id="chaupaalnews.pk">
+    <display-name>Chaupaal News</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/a/a1/CHAUPAL_LOGO.png" />
+  </channel>
+  <channel id="asiaonenews.pk">
+    <display-name>AsiaOne News</display-name>
+    <icon src="https://static.wikia.nocookie.net/logopedia/images/a/a8/AsiaOne_logo.svg/revision/latest?cb=20210809145456" />
+  </channel>
+  <channel id="aryworld.pk">
+    <display-name>ARY World</display-name>
+    <icon src="https://static.wikia.nocookie.net/logopedia/images/f/ff/ARY_News.png/revision/latest?cb=20111001144016" />
+  </channel>
+  <channel id="aljazeera.pk">
+    <display-name>AL Jazeera</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/UK/AlJazeeraEnglish.uk.png" />
+  </channel>
+  <channel id="dwnews.pk">
+    <display-name>DW News</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Poland/DW-DE.pl.png" />
+  </channel>
+  <channel id="trtworld.pk">
+    <display-name>TRT World</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZY1nAZOnVtY1Hp8C0YdpBetTDF1HzDBehk&amp;linkpassword=&amp;size=2048x270&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="mnews.pk">
+    <display-name>M News</display-name>
+    <icon src="https://mnews.pk/wp-content/uploads/2025/10/mnews-logo-news.png" />
+  </channel>
+  <channel id="aurnews.pk">
+    <display-name>Aur News</display-name>
+    <icon src="https://pbs.twimg.com/profile_images/1560245569964097536/0mCbppYO_400x400.jpg" />
+  </channel>
+  <channel id="suchnews.pk">
+    <display-name>Such News</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZOkUIZ4UxlQYHA078anU3LsG9aA8l29l6V&amp;linkpassword=&amp;size=233x250&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="ptvnews.pk">
+    <display-name>PTV News</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZJWStZaKFzSY941JRpuvtMKriRlyYl1zhk&amp;linkpassword=&amp;size=400x342&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="ptvworld.pk">
+    <display-name>PTV World</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZxmStZ0VNvfdw7TSSHyjTKHgNhvSN67RJ7&amp;linkpassword=&amp;size=500x435&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="ptvglobal.pk">
+    <display-name>PTV Global</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZRWStZ04aNBNFrdihUGdfHmrDMCVVdSTiV&amp;linkpassword=&amp;size=450x388&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="ptvnational.pk">
+    <display-name>PTV National</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZ2AmwZX9DwVkyQROR2dwshubKp55CNajHy&amp;linkpassword=undefined&amp;size=200x88&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="discoverpakistan.pk">
+    <display-name>Discover Pakistan</display-name>
+    <icon src="https://www.discoverpakistan.tv/assets/dp-logo-DEj6gG6U.png" />
+  </channel>
+  <channel id="geotv.pk">
+    <display-name>Geo Entertainment</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZgRxKZrq4saM6tBn0nI3OI0Qtz1J3NdOLk&amp;linkpassword=undefined&amp;size=400x366&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="arydigital.pk">
+    <display-name>ARY Digital</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZrhuKZUuBhEqGEG9Xb7yBb90P0W7USOlqk&amp;linkpassword=undefined&amp;size=300x242&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="humtv.pk">
+    <display-name>HUM TV</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZR4xKZzahuTFtKmnb3eyj0AlrWNQMOTFXy&amp;linkpassword=undefined&amp;size=350x298&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="greenentertainment.pk">
+    <display-name>Green Entertainment</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZpmLtZJjWN6QY34rX3Ugh6ASl0GuTRkxW7&amp;linkpassword=&amp;size=602x292&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="geokahani.pk">
+    <display-name>Geo Kahani</display-name>
+    <icon src="https://s9.gifyu.com/images/SFxdh.png" />
+  </channel>
+  <channel id="hummasala.pk">
+    <display-name>HUM Masala</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZl1QIZxsEGLnjNb653Fc2b8qwDmf4xYgiy&amp;linkpassword=&amp;size=1024x1024&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="humsitaray.pk">
+    <display-name>HUM Sitaray</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZPeuKZTKRu4jD4rFHa5MUppi321f5O32lX&amp;linkpassword=undefined&amp;size=800x450&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="ptvhome.pk">
+    <display-name>PTV Home</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZdmStZ6HNa760NdmVIwFME5je9T4RHCehV&amp;linkpassword=&amp;size=400x359&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="inplus.pk">
+    <display-name>IN Plus</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZV4StZ9J621Mt1TOki45n7pzAfSLYWQY7V&amp;linkpassword=&amp;size=900x900&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="sabtv.pk">
+    <display-name>SAB TV</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZE4StZGslBsJFNhVJhWjaIeSJUSLoiUy4y&amp;linkpassword=&amp;size=500x500&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="atv.pk">
+    <display-name>ATV</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZJ0NtZYjjj4KkM1dmPoYkoEJzCDhJgEfay&amp;linkpassword=&amp;size=1080x1288&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="aurlife.pk">
+    <display-name>AUR Life</display-name>
+    <icon src="https://aur.tv/wp-content/uploads/2021/12/aur-network-1455x1536.png" />
+  </channel>
+  <channel id="aantv.pk">
+    <display-name>AAN TV</display-name>
+    <icon src="https://play-lh.googleusercontent.com/f6hUDFwl7zmfsvxfDj2hqWkfv2sPYpycb_WBDBGSMoNCrGzhpC9MHg9ygYK8nKgTDLMK=w240-h480-rw" />
+  </channel>
+  <channel id="muntv.pk">
+    <display-name>MUN TV</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZgYStZAtPKSqx8RGf4y6P6QIPfKy2YY9Dk&amp;linkpassword=&amp;size=500x280&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="ltnfamilypk.pk">
+    <display-name>LTN Family PK</display-name>
+    <icon src="https://i.imgur.com/n4CenYn.png" />
+  </channel>
+  <channel id="tvone.pk">
+    <display-name>TV One</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZMQStZG7d57SvjAfLQqePjq3orR5pyvpk0&amp;linkpassword=&amp;size=512x193&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="expressentertainment.pk">
+    <display-name>Express Ent</display-name>
+    <icon src="https://static.wikia.nocookie.net/logopedia/images/e/e8/Express_Entertainment.png/revision/latest?cb=20111226120553" />
+  </channel>
+  <channel id="apnatv.pk">
+    <display-name>Apna TV</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZCQStZUr6vU8CbfgVNV2RvXmbDphemK6ek&amp;linkpassword=&amp;size=300x300&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="aajentertainment.pk">
+    <display-name>Aaj Entertainment</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZnQStZ6Qdin81YsWVCz6l6kb754LU4fQay&amp;linkpassword=&amp;size=142x222&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="mentertainment.pk">
+    <display-name>M Entertainment</display-name>
+    <icon src="https://play-lh.googleusercontent.com/Jv8t6V_SSttutRDDcWo3GcGWYCy8SQxSkjFj037kGA_uc3KZE9AkQ4eSFI_xZoSsOqxcGlbBHY6CyZULUYUfHA" />
+  </channel>
+  <channel id="mworld.pk">
+    <display-name>M World</display-name>
+    <icon src="https://play-lh.googleusercontent.com/h8eGGBxmbvPB2lTe23q8mrVwnqhtW8AQiF7ZaQKQbi_XCDwXEuTU989vEkOJwreui-DBJZ2tS7yS7-rtzjHEzxs=w240-h480-rw" />
+  </channel>
+  <channel id="aplus.pk">
+    <display-name>A Plus</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/en/5/5b/A-Plus_TV_Logo.png" />
+  </channel>
+  <channel id="aryfamily.uk">
+    <display-name>ARY Family</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZxy6KZdtkCxcpjhMzRxQAcHC7Dy5gnEV57&amp;linkpassword=&amp;size=300x242&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="cartoonnetworkurdu.pk">
+    <display-name>Cartoon Network Urdu</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZGXUIZkOGmXkfOYq4oj031N1HOUmyykCVV&amp;linkpassword=&amp;size=512x307&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="kidszone.pk">
+    <display-name>Kids Zone</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZNH4tZLLqI4b8K2Kb9d9HKEFmsWz1K1udy&amp;linkpassword=&amp;size=900x900&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="planetfunkidspk.pk">
+    <display-name>Planet Fun Kids PK</display-name>
+    <icon src="https://static.wikia.nocookie.net/logopedia/images/4/47/PlanetFun_logo_last.png/revision/latest/scale-to-width-down/200?cb=20230115174146" />
+  </channel>
+  <channel id="minimax.pk">
+    <display-name>Minimax</display-name>
+    <icon src="https://static.wikia.nocookie.net/logopedia/images/5/54/Minimax_2021.png/revision/latest?cb=20210701112736" />
+  </channel>
+  <channel id="babytvpk.pk">
+    <display-name>Baby TV PK</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/en/thumb/b/bc/BabyTV_logo.png/250px-BabyTV_logo.png" />
+  </channel>
+  <channel id="disneychannel.in">
+    <display-name>Disney Hindi</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZtsnAZjUFu12u9K8594VV1vse1d4BrqWUX&amp;linkpassword=&amp;size=220x98&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="disneyjnrhindi.pk">
+    <display-name>Disney Jnr Hindi</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZvsnAZ6hoavi8oMeXnmf5TpevgaQKdpvMV&amp;linkpassword=&amp;size=512x154&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="nick.in">
+    <display-name>Nick Hindi</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZhsnAZ4VauDFTFvGzitdrz1ubqn7KfJcKy&amp;linkpassword=&amp;size=512x217&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="pogo.in">
+    <display-name>Pogo</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZ9VUIZLHlNoCf6VmpamA3VCMWUzyGlxoX0&amp;linkpassword=&amp;size=249x60&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="hungama.in">
+    <display-name>Hungama</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZ4VUIZ7ohLYmyIi8BD4BWdxAr7AHg7xetk&amp;linkpassword=&amp;size=512x431&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="sonic.pk">
+    <display-name>Sonic</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZVDnAZwnRS0O38pcV2QUtyp3HWUQYKHgqy&amp;linkpassword=&amp;size=512x199&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="sonyyaykids.pk">
+    <display-name>Sony Yay Kids</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZiWnAZf4DOEPA0AsukMDuSw4xTgBitDbQk&amp;linkpassword=&amp;size=150x150&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="discoverykids.in">
+    <display-name>Discovery Kids</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZyDnAZGkBYzIC7DML6K1ivstpimp0EstGX&amp;linkpassword=&amp;size=512x459&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="wowkidz.pk">
+    <display-name>Wow Kidz</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZ4snAZx8avGnkF815DfRtc9HfzikNnbcvk&amp;linkpassword=&amp;size=1024x1024&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="motupatlu.pk">
+    <display-name>Motu Patlu</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZ9DnAZCSxE744KrMLDJwpYmJhyUuu4iynk&amp;linkpassword=&amp;size=300x250&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="mrbean.pk">
+    <display-name>Mr Bean</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZbDnAZWX0Rp3WhoJBcrB3tNFzdgkdjP7Mk&amp;linkpassword=&amp;size=1024x1024&amp;crop=0&amp;type=auto56" />
+  </channel>
+  <channel id="looneytunes.pk">
+    <display-name>Looney Tunes</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZsDnAZ3UY8rXdlNLzvnmsvtxmgQ8h2rxik&amp;linkpassword=&amp;size=180x288&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="tomandjerry.pk">
+    <display-name>Tom and Jerry</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZ2DnAZ9X5PryFsEjfWmUIgTQQlqby9U3vV&amp;linkpassword=&amp;size=250x53&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="animalplanet.pk">
+    <display-name>Animal Planet</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/UK/AnimalPlanet.uk.png" />
+  </channel>
+  <channel id="natgeo.pk">
+    <display-name>Nat Geo</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZADnAZqcwWsEOAMQyTIsd6zj1Eg060M8Ny&amp;linkpassword=&amp;size=512x151&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="discovery.pk">
+    <display-name>Discovery</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZxDnAZvdCQ0zY6UDY6zg343c9jimKpMEj7&amp;linkpassword=&amp;size=512x106&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="sonybbcearth.pk">
+    <display-name>Sony BBC Earth</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZbz4tZ7Qob2fQ3ezHhbxLnNi8MM86pGkmV&amp;linkpassword=&amp;size=981x1001&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="ptvsports.pk">
+    <display-name>PTV Sports</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZXQSwZIwyJlrjcR47NfCxe8kWb6fYpYYDy&amp;linkpassword=undefined&amp;size=400x356&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="tensports.pk">
+    <display-name>Ten Sports</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZbQSwZsoPpvwKp48bVzqA3dWFkzJi7ybLX&amp;linkpassword=undefined&amp;size=1000x219&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="geosuper.pk">
+    <display-name>Geo Super</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZbxuKZVYlD0AyT72y4IunaW0Sz2SybUt6k&amp;linkpassword=undefined&amp;size=300x309&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="asports.pk">
+    <display-name>A Sports</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZnC6qZcypIrhtAhKyghvIQzwMuHyCIvpUX&amp;linkpassword=&amp;size=1080x1080&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="msports.pk">
+    <display-name>M Sports</display-name>
+    <icon src="https://msports.pk/wp-content/uploads/2026/02/m-sports-300.png" />
+  </channel>
+  <channel id="fastsports.pk">
+    <display-name>Fast Sports</display-name>
+    <icon src="https://www.fastsports.tv/wp-content/uploads/2024/06/cropped-fs_logo.png" />
+  </channel>
+  <channel id="Willow.us">
+    <display-name>Willow Cricket</display-name>
+    <display-name>Willow Sports</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZcVxKZfG4rJsLFHlhroYw0CrUs5h4iBc37&amp;linkpassword=undefined&amp;size=850x290&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Willow2.us">
+    <display-name>Willow Cricket 2</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZxVxKZov6V3fNMAMXNTbe4cW8el0p4Mqry&amp;linkpassword=undefined&amp;size=900x261&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="cricketgold.pk">
+    <display-name>Cricket Gold</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZwqYKZKvMw5TuhAqVPjC4zPRTiOQ2II9yX&amp;linkpassword=&amp;size=750x305&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="NSW-SydneyFOXCRICKET.au">
+    <display-name>Fox Sports 501</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZtLSwZmO6sXWSRdzyTLmmdSrhOJ4UBXHAX&amp;linkpassword=undefined&amp;size=583x800&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="NSW-SydneyFOXLEAGUE.au">
+    <display-name>Fox Sports 502</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Australia/NSW-SydneyFOXLEAGUE.au.png" />
+  </channel>
+  <channel id="NSW-SydneyFOXSPORTS503.au">
+    <display-name>Fox Sports 503</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Australia/NSW-SydneyFOXSPORTS503.au.png" />
+  </channel>
+  <channel id="NSW-SydneyFoxFooty.au">
+    <display-name>Fox Sports 504</display-name>
+    <icon src="http://b1gchlogos.xyz/wp-content/uploads/2023/06/Fox-Sports-4.png" />
+  </channel>
+  <channel id="NSW-SydneyFOXSPORTS505.au">
+    <display-name>Fox Sports 505</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Australia/NSW-SydneyFOXSPORTS505.au.png" />
+  </channel>
+  <channel id="NSW-SydneyFOXSPORTS506.au">
+    <display-name>Fox Sports 506</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Australia/NSW-SydneyFOXSPORTS506.au.png" />
+  </channel>
+  <channel id="NSW-SydneyFOXSPORTSMORE.au">
+    <display-name>Fox Sports 507</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Australia/NSW-SydneyFOXSPORTSMORE.au.png" />
+  </channel>
+  <channel id="NSW-SydneyFoxSportsNews.au">
+    <display-name>Fox Sports News</display-name>
+    <icon src="https://ptvs.live:443/images/eGqxKQFYBvdaZ1gtJTHXn3__f_UJtVvPOz2YTaguvNlJ4uAbeVMMi22xqBg3HTwNooM98vonCeXFyzvyNi8O8A.png" />
+  </channel>
+  <channel id="SkySportsPlus.uk">
+    <display-name>Sky Sports+</display-name>
+    <icon src="https://bananamuncher.com:443/images/bZ1R7TY56FRPJQrVdyAVu3zC5Ey_p-ctjEMBjDa5D3G41CBF_8VBuk9ktAI-tEbKQ9VdhH9TJ8Rh8Pr3KR15sAXyYt4tVWXbj4rhLKS4ZALCX2rzDQpJnDZioClbFRf8UwJvQTK6uEJO5QqWZ5v9CIRZ1JWqhcEX1xXAtVX6LjRxNozIk3C7fFUwAx2azqUW.png" />
+  </channel>
+  <channel id="SkySportsMainEvent.uk">
+    <display-name>Sky Sports Main Event</display-name>
+    <icon src="https://bananamuncher.com:443/images/bZ1R7TY56FRPJQrVdyAVu3zC5Ey_p-ctjEMBjDa5D3G41CBF_8VBuk9ktAI-tEbKQ9VdhH9TJ8Rh8Pr3KR15sAXyYt4tVWXbj4rhLKS4ZAKZ7CrFGxnFSLJy8_qPjyE_skbo7Z90of3Zq1Ccc2UQYT_9kNuiaxtnHIx-R6ZUh-_qkXCp9Qv91u2Q24YYTvOk.png" />
+  </channel>
+  <channel id="skysportscricket.uk">
+    <display-name>Sky Sports Cricket</display-name>
+    <icon src="https://bananamuncher.com:443/images/bZ1R7TY56FRPJQrVdyAVu3zC5Ey_p-ctjEMBjDa5D3G41CBF_8VBuk9ktAI-tEbKQ9VdhH9TJ8Rh8Pr3KR15sAXyYt4tVWXbj4rhLKS4ZALlCTXxaS8fu9REAkb1WUNRNHZ1j8tscS907d0EZGmeaAucEyGI0MggjBuqiHj6VVrAzQHIGuw36pIzCLLVX5zI.png" />
+  </channel>
+  <channel id="skysportsfootball.uk">
+    <display-name>Sky Sports Football</display-name>
+    <icon src="https://bananamuncher.com:443/images/bZ1R7TY56FRPJQrVdyAVu3zC5Ey_p-ctjEMBjDa5D3G41CBF_8VBuk9ktAI-tEbKQ9VdhH9TJ8Rh8Pr3KR15sAXyYt4tVWXbj4rhLKS4ZALG03Y24gSs38p5Vkniv5yUoeFhx1I0YaLVYEc1EzqehGXrcpw4Czu_UU0tjoGXDbIoZO1xQgxOec8adMGwWzE4.png" />
+  </channel>
+  <channel id="SkySportsPremierLeague.uk">
+    <display-name>Sky Sports Premier League</display-name>
+    <icon src="https://bananamuncher.com:443/images/bZ1R7TY56FRPJQrVdyAVu3zC5Ey_p-ctjEMBjDa5D3G41CBF_8VBuk9ktAI-tEbKQ9VdhH9TJ8Rh8Pr3KR15sAXyYt4tVWXbj4rhLKS4ZAKKb3F5Ae5gnEWV1FhR9y-W5pYxm6IYrljeI_wZwDkHxQj43ZRAxI0TaH-R9tbdfWVAzW-VQ-4xtluFcLBnsuRw.png" />
+  </channel>
+  <channel id="skysportsgolf.uk">
+    <display-name>Sky Sports Golf</display-name>
+    <icon src="https://bananamuncher.com:443/images/bZ1R7TY56FRPJQrVdyAVu3zC5Ey_p-ctjEMBjDa5D3G41CBF_8VBuk9ktAI-tEbKQ9VdhH9TJ8Rh8Pr3KR15sAXyYt4tVWXbj4rhLKS4ZAIUs9D1YGxVT1ORP4V8r4MKoeLLpkwnJEiOPBkdxITE87UyAsgT4viPR0GzNH--Gd3_JncUugljR9Aw39pID2n5.png" />
+  </channel>
+  <channel id="SkySportsTennis.uk">
+    <display-name>Sky Sports Tennis</display-name>
+    <icon src="https://bananamuncher.com:443/images/bZ1R7TY56FRPJQrVdyAVu3zC5Ey_p-ctjEMBjDa5D3G41CBF_8VBuk9ktAI-tEbKQ9VdhH9TJ8Rh8Pr3KR15sAXyYt4tVWXbj4rhLKS4ZAJ01Ur93XkXRmw9XiPXFF3IKT-GGvuFuEyWm7izpy6rIAp-zbEpNRImPLVW2hHmBFlnxVPmsqZisircJ6Vd7EYh.png" />
+  </channel>
+  <channel id="skysportsnews.uk">
+    <display-name>Sky Sports News</display-name>
+    <icon src="https://bananamuncher.com:443/images/bZ1R7TY56FRPJQrVdyAVu3zC5Ey_p-ctjEMBjDa5D3G41CBF_8VBuk9ktAI-tEbKQ9VdhH9TJ8Rh8Pr3KR15sAXyYt4tVWXbj4rhLKS4ZALVFuSqzgFuI4wjQ3IYlmx0eeEslkaCsu-bXK51g7w3S-Qb8Cy807HPgwr0RQX8bl7fVG7X1czX9jsjo0Zx-d3D.png" />
+  </channel>
+  <channel id="skysportsaction.uk">
+    <display-name>Sky Sports Action</display-name>
+    <icon src="https://bananamuncher.com:443/images/bZ1R7TY56FRPJQrVdyAVu3zC5Ey_p-ctjEMBjDa5D3G41CBF_8VBuk9ktAI-tEbKQ9VdhH9TJ8Rh8Pr3KR15sAXyYt4tVWXbj4rhLKS4ZAKl91n3X0VXlATLC5mKXlj2_NlxsoTmACFXCOY3g1VgMDOrc6rUlHHph6gECQjfBI9kduCUkTiMt-6YLe5MeXD_.png" />
+  </channel>
+  <channel id="skysportsracing.uk">
+    <display-name>Sky Sports Racing</display-name>
+    <icon src="https://bananamuncher.com:443/images/bZ1R7TY56FRPJQrVdyAVu3zC5Ey_p-ctjEMBjDa5D3G41CBF_8VBuk9ktAI-tEbKQ9VdhH9TJ8Rh8Pr3KR15sAXyYt4tVWXbj4rhLKS4ZALjdYWNeRgMNo7rKsvs6iTLPWuBOKXP9_XAFUB4YS9uC5VICEnoJ5kSbiYRN3ADf8HXAds6vfqJOP7THzHXnr4k.png" />
+  </channel>
+  <channel id="skysportsf1.uk">
+    <display-name>Sky Sports F1</display-name>
+    <icon src="https://bananamuncher.com:443/images/bZ1R7TY56FRPJQrVdyAVu3zC5Ey_p-ctjEMBjDa5D3G41CBF_8VBuk9ktAI-tEbKQ9VdhH9TJ8Rh8Pr3KR15sAXyYt4tVWXbj4rhLKS4ZALeM6JenHjzMCyo5ohZSaw51G1AzVwTUt4SZEZnj4ypO3RmVcL4upVNrjMsMSXtA3eb_aRfdgaPas-25AFa14vp.png" />
+  </channel>
+  <channel id="skysportsmix.uk">
+    <display-name>Sky Sports Mix</display-name>
+    <icon src="https://bananamuncher.com:443/images/bZ1R7TY56FRPJQrVdyAVu3zC5Ey_p-ctjEMBjDa5D3G41CBF_8VBuk9ktAI-tEbKQ9VdhH9TJ8Rh8Pr3KR15sAXyYt4tVWXbj4rhLKS4ZAL37FP6A9aMlbB3L7ksk3_d576RpB4TN2VSA0HLFBgEzLvpiHmGNY5zXSPQ4MBuZtTrB5hPtzWOGSWL-vw1_q-7.png" />
+  </channel>
+  <channel id="SkySport1.nz">
+    <display-name>Sky Sport 1 NZ</display-name>
+    <display-name>Sky Sport NZ 4K UHD</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/New_Zealand/SkySport1.nz.png" />
+  </channel>
+  <channel id="SkySport2.nz">
+    <display-name>Sky Sport 2 NZ</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/New_Zealand/SkySport2.nz.png" />
+  </channel>
+  <channel id="SkySport3.nz">
+    <display-name>Sky Sport 3 NZ</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/New_Zealand/SkySport3.nz.png" />
+  </channel>
+  <channel id="SkySport4.nz">
+    <display-name>Sky Sport 4 NZ</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/New_Zealand/SkySport4.nz.png" />
+  </channel>
+  <channel id="SkySport5.nz">
+    <display-name>Sky Sport 5 NZ</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/New_Zealand/SkySport5.nz.png" />
+  </channel>
+  <channel id="SkySport6.nz">
+    <display-name>Sky Sport 6 NZ</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/New_Zealand/SkySport6.nz.png" />
+  </channel>
+  <channel id="SkySport7.nz">
+    <display-name>Sky Sport 7 NZ</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/New_Zealand/SkySport7.nz.png" />
+  </channel>
+  <channel id="SkySportPremierLeague.nz">
+    <display-name>Sky Sport 8 NZ</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/New_Zealand/SkySportPremierLeague.nz.png" />
+  </channel>
+  <channel id="SkySport9.nz">
+    <display-name>Sky Sport 9 NZ</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/New_Zealand/SkySport9.nz.png" />
+  </channel>
+  <channel id="SkySportSelect.nz">
+    <display-name>Sky Sport Select NZ</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/New_Zealand/SkySportSelect.nz.png" />
+  </channel>
+  <channel id="TNTSports1.uk">
+    <display-name>TNT Sports 1</display-name>
+    <icon src="https://bananamuncher.com:443/images/bZ1R7TY56FRPJQrVdyAVu3zC5Ey_p-ctjEMBjDa5D3G41CBF_8VBuk9ktAI-tEbKROCjg2ZBucT0vAs1CoXyxRGcVjCHSy83gO_VCFHlsfM8j3UZYnONiVPw7XWz7_UOxELRUX6lSKVPhbo6CkXYeg.png" />
+  </channel>
+  <channel id="TNTSports2.uk">
+    <display-name>TNT Sports 2</display-name>
+    <icon src="https://bananamuncher.com:443/images/bZ1R7TY56FRPJQrVdyAVu3zC5Ey_p-ctjEMBjDa5D3G41CBF_8VBuk9ktAI-tEbKROCjg2ZBucT0vAs1CoXyxRGcVjCHSy83gO_VCFHlsfMBBkvz4MLVicqchJKXsxx8nZi5Q4-L-_3LGckdgw8nvA.png" />
+  </channel>
+  <channel id="TNTSports3.uk">
+    <display-name>TNT Sports 3</display-name>
+    <icon src="https://bananamuncher.com:443/images/bZ1R7TY56FRPJQrVdyAVu3zC5Ey_p-ctjEMBjDa5D3G41CBF_8VBuk9ktAI-tEbKROCjg2ZBucT0vAs1CoXyxRGcVjCHSy83gO_VCFHlsfME3em5D-hBHHfvxCa1U2M_Oytj6CNQ91lVjbK6gORWqQ.png" />
+  </channel>
+  <channel id="TNTSports4.uk">
+    <display-name>TNT Sports 4</display-name>
+    <icon src="https://bananamuncher.com:443/images/bZ1R7TY56FRPJQrVdyAVu3zC5Ey_p-ctjEMBjDa5D3G41CBF_8VBuk9ktAI-tEbKROCjg2ZBucT0vAs1CoXyxRGcVjCHSy83gO_VCFHlsfPIj4b3al1W4CZ95Pok4KzuyhKN_0PoyO4sFCR_wa5j1w.png" />
+  </channel>
+  <channel id="sonyten1hd.in">
+    <display-name>Sony Sports 1</display-name>
+    <icon src="https://i.imgur.com/hWo7Ba4.png" />
+  </channel>
+  <channel id="sonyten2hd.in">
+    <display-name>Sony Sports 2</display-name>
+    <icon src="https://i.imgur.com/W96KVqu.png" />
+  </channel>
+  <channel id="sonyten3hd.in">
+    <display-name>Sony Sports 3</display-name>
+    <icon src="https://i.imgur.com/vG19HxD.png" />
+  </channel>
+  <channel id="sonysports4.pk">
+    <display-name>Sony Sports 4</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-ten-4-in.png" />
+  </channel>
+  <channel id="sonysixhd.in">
+    <display-name>Sony Sports 5</display-name>
+    <icon src="https://i.imgur.com/40BbQUd.png" />
+  </channel>
+  <channel id="starsports1hd.in">
+    <display-name>Star Sports 1 English</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZMjuKZSLY5pAb156JNHp6kvutm1kAiTHmk&amp;linkpassword=&amp;size=800x450&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="starsports1hdhindi.in">
+    <display-name>Star Sports 1 Hindi</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZMjuKZSLY5pAb156JNHp6kvutm1kAiTHmk&amp;linkpassword=&amp;size=800x450&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="starsportsselect1hd.in">
+    <display-name>Star Sports 1 Select</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZMjuKZSLY5pAb156JNHp6kvutm1kAiTHmk&amp;linkpassword=&amp;size=800x450&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="starsports2hd.in">
+    <display-name>Star Sports 2 English</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZ5fuKZpCF1qbK2S2mnjDaTffyXHuBeCCI7&amp;linkpassword=&amp;size=800x450&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="sports18.in">
+    <display-name>Star Sports 2 Hindi</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZ5fuKZpCF1qbK2S2mnjDaTffyXHuBeCCI7&amp;linkpassword=&amp;size=800x450&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="starsportsselecthd2.in">
+    <display-name>Star Sports 2 Select</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZ5fuKZpCF1qbK2S2mnjDaTffyXHuBeCCI7&amp;linkpassword=&amp;size=800x450&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="starsports3.pk">
+    <display-name>Star Sports 3</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZhfuKZswjNHuqAU8QMc43OavH0bhfnQDYV&amp;linkpassword=&amp;size=800x450&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="unite8sports1.pk">
+    <display-name>Unite8 Sports 1</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZq6KcZ7dSSaqffdR8CEBq0aEBvABWUEMzX&amp;linkpassword=&amp;size=1944x711&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="unite8sports2.pk">
+    <display-name>Unite8 Sports 2</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZO6KcZv8VRJROehXHki3MOyWagNmuGxMwV&amp;linkpassword=&amp;size=2400x948&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="paparesports.pk">
+    <display-name>Papare Sports</display-name>
+    <icon src="https://www.thepapare.com/wp-content/uploads/Logo-01.png" />
+  </channel>
+  <channel id="tsports.pk">
+    <display-name>T Sports</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZA9iKZOXGpXhN5mbfVrmwhoAieg8d05wCV&amp;linkpassword=undefined&amp;size=1500x651&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="eurosport.pk">
+    <display-name>Eurosport</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/f/f6/Tv-channel_%E2%94%82_eurosport_1.png?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original" />
+  </channel>
+  <channel id="tencricketsl.pk">
+    <display-name>Ten Cricket SL</display-name>
+    <icon src="https://static.wikia.nocookie.net/logopedia/images/7/74/TEN_Cricket.png/revision/latest/scale-to-width-down/300?cb=20110926151853" />
+  </channel>
+  <channel id="HubSports1.sg">
+    <display-name>Hub Sports 1</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/HubSports1.sg.png" />
+  </channel>
+  <channel id="HubSports2.sg">
+    <display-name>Hub Sports 2</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/HubSports2.sg.png" />
+  </channel>
+  <channel id="HubSports3.sg">
+    <display-name>Hub Sports 3</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/HubSports3.sg.png" />
+  </channel>
+  <channel id="HubSports4.sg">
+    <display-name>Hub Sports 4</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/HubSports4.sg.png" />
+  </channel>
+  <channel id="HubSports5.sg">
+    <display-name>Hub Sports 5</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/HubSports5.sg.png" />
+  </channel>
+  <channel id="beinsportsglobal.qa">
+    <display-name>beIN Sports Global</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/beinsports/old/stacked/bein-sports-int.png" />
+  </channel>
+  <channel id="beinsportsnews.qa">
+    <display-name>beIN Sports News</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/beinsports/old/stacked/bein-sports-news-arabic-int.png" />
+  </channel>
+  <channel id="beinsports1.qa">
+    <display-name>beIN Sports 1</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/beinsports/old/stacked/bein-sports-1-int.png" />
+  </channel>
+  <channel id="beinsports2.qa">
+    <display-name>beIN Sports 2</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/beinsports/old/stacked/bein-sports-2-int.png" />
+  </channel>
+  <channel id="beinsports3.qa">
+    <display-name>beIN Sports 3</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/beinsports/old/stacked/bein-sports-3-int.png" />
+  </channel>
+  <channel id="beinsports4.qa">
+    <display-name>beIN Sports 4</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/beinsports/old/stacked/bein-sports-4-int.png" />
+  </channel>
+  <channel id="beinsports5.qa">
+    <display-name>beIN Sports 5</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/beinsports/old/stacked/bein-sports-5-int.png" />
+  </channel>
+  <channel id="beinsports6.qa">
+    <display-name>beIN Sports 6</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/beinsports/old/stacked/bein-sports-6-int.png" />
+  </channel>
+  <channel id="beinsports7.qa">
+    <display-name>beIN Sports 7</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/beinsports/old/stacked/bein-sports-7-int.png" />
+  </channel>
+  <channel id="beinsports8.qa">
+    <display-name>beIN Sports 8</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/beinsports/old/stacked/bein-sports-8-int.png" />
+  </channel>
+  <channel id="beIN_SPORTS9_DIGITAL_Mono.bi-ar">
+    <display-name>beIN Sports 9</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/beinsports/old/stacked/bein-sports-9-int.png" />
+  </channel>
+  <channel id="beinsports1en.qa">
+    <display-name>beIN Sports 1 English</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-1-english-mea.png" />
+  </channel>
+  <channel id="beinsports2en.qa">
+    <display-name>beIN Sports 2 English</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-2-english-mea.png" />
+  </channel>
+  <channel id="beinsports1fr.qa">
+    <display-name>beIN Sports 1 French</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-1-french-mea.png" />
+  </channel>
+  <channel id="beinsports2french.pk">
+    <display-name>beIN Sports 2 French</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-2-french-mea.png" />
+  </channel>
+  <channel id="beinsportsafc.qa">
+    <display-name>beIN Sports AFC</display-name>
+    <icon src="https://s9.gifyu.com/images/SFkOl.png" />
+  </channel>
+  <channel id="beINSPORTS1.hk">
+    <display-name>NowHK beIN 1</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/beINSPORTS1.hk.png" />
+  </channel>
+  <channel id="beINSPORTS2.hk">
+    <display-name>NowHK beIN 2</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/beINSPORTS2.hk.png" />
+  </channel>
+  <channel id="beINSPORTS3.hk">
+    <display-name>NowHK beIN 3</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/beINSPORTS3.hk.png" />
+  </channel>
+  <channel id="beINSPORTS4.hk">
+    <display-name>NowHK beIN 4</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/beINSPORTS4.hk.png" />
+  </channel>
+  <channel id="beINSPORTS5.hk">
+    <display-name>NowHK beIN 5</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/beINSPORTS5.hk.png" />
+  </channel>
+  <channel id="beINSPORTS6.hk">
+    <display-name>NowHK beIN 6</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/beINSPORTS6.hk.png" />
+  </channel>
+  <channel id="NowGolf2.hk">
+    <display-name>NowHK Golf 2</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowGolf2.hk.png" />
+  </channel>
+  <channel id="NowGolf3.hk">
+    <display-name>NowHK Golf 3</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowGolf3.hk.png" />
+  </channel>
+  <channel id="NowSportsPremierLeagueTV.hk">
+    <display-name>NowHK PL TV</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSportsPremierLeagueTV.hk.png" />
+  </channel>
+  <channel id="NowSportsPremierLeague1.hk">
+    <display-name>NowHK PL 1</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSportsPremierLeague1.hk.png" />
+  </channel>
+  <channel id="NowSportsPremierLeague2.hk">
+    <display-name>NowHK PL 2</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSportsPremierLeague2.hk.png" />
+  </channel>
+  <channel id="NowSportsPremierLeague3.hk">
+    <display-name>NowHK PL 3</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSportsPremierLeague3.hk.png" />
+  </channel>
+  <channel id="NowSportsPremierLeague4.hk">
+    <display-name>NowHK PL 4</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSportsPremierLeague4.hk.png" />
+  </channel>
+  <channel id="NowSportsPremierLeague5.hk">
+    <display-name>NowHK PL 5</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSportsPremierLeague5.hk.png" />
+  </channel>
+  <channel id="NowSportsPremierLeague6.hk">
+    <display-name>NowHK PL6 6</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSportsPremierLeague6.hk.png" />
+  </channel>
+  <channel id="NowSports1.hk">
+    <display-name>NowHK Sports 1</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSports1.hk.png" />
+  </channel>
+  <channel id="NowSports2.hk">
+    <display-name>NowHK Sports 2</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSports2.hk.png" />
+  </channel>
+  <channel id="NowSports3.hk">
+    <display-name>NowHK Sports 3</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSports3.hk.png" />
+  </channel>
+  <channel id="NowSports4.hk">
+    <display-name>NowHK Sports 4</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSports4.hk.png" />
+  </channel>
+  <channel id="NowSports5.hk">
+    <display-name>NowHK Sports 5</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSports5.hk.png" />
+  </channel>
+  <channel id="NowSports6.hk">
+    <display-name>NowHK Sports 6</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSports6.hk.png" />
+  </channel>
+  <channel id="NowSports7.hk">
+    <display-name>NowHK Sports 7</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSports7.hk.png" />
+  </channel>
+  <channel id="NowSportsPlus.hk">
+    <display-name>NowHK Sports Plus</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSportsPlus.hk.png" />
+  </channel>
+  <channel id="NowSportsPrime.hk">
+    <display-name>NowHK Sports Prime</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSportsPrime.hk.png" />
+  </channel>
+  <channel id="HubPremier1.sg">
+    <display-name>Hub Premier 1</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/HubPremier1.sg.png" />
+  </channel>
+  <channel id="HubPremier2.sg">
+    <display-name>Hub Premier 2</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/HubPremier2.sg.png" />
+  </channel>
+  <channel id="HubPremier3.sg">
+    <display-name>Hub Premier 3</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/HubPremier3.sg.png" />
+  </channel>
+  <channel id="HubPremier4.sg">
+    <display-name>Hub Premier 4</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/HubPremier4.sg.png" />
+  </channel>
+  <channel id="HubPremier5.sg">
+    <display-name>Hub Premier 5</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/HubPremier5.sg.png" />
+  </channel>
+  <channel id="HubPremier6.sg">
+    <display-name>Hub Premier 6</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/HubPremier6.sg.png" />
+  </channel>
+  <channel id="HubPremier7.sg">
+    <display-name>Hub Premier 7</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/HubPremier7.sg.png" />
+  </channel>
+  <channel id="HubPremier8.sg">
+    <display-name>Hub Premier 8</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/HubPremier8.sg.png" />
+  </channel>
+  <channel id="hubpremier9.pk">
+    <display-name>Hub Premier 9</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/HubPremier9.sg.png" />
+  </channel>
+  <channel id="hubpremier10.pk">
+    <display-name>Hub Premier 10</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/HubPremier10.sg.png" />
+  </channel>
+  <channel id="hubpremier11.pk">
+    <display-name>Hub Premier 11</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/HubPremier11.sg.png" />
+  </channel>
+  <channel id="PremierSports1.uk">
+    <display-name>Premier Sports 1</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/UK/PremierSports1.uk.png" />
+  </channel>
+  <channel id="PremierSports2.uk">
+    <display-name>Premier Sports 2</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/UK/PremierSports2.uk.png" />
+  </channel>
+  <channel id="ESPN.au">
+    <display-name>ESPN 1 AU</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Australia/ESPN.au.png" />
+  </channel>
+  <channel id="ESPN2.au">
+    <display-name>ESPN 2 AU</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Australia/ESPN.au.png" />
+  </channel>
+  <channel id="espn1caribbean.pk">
+    <display-name>ESPN 1 Caribbean</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Australia/ESPN.au.png" />
+  </channel>
+  <channel id="ESPN.za">
+    <display-name>SuperSport ESPN 1</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Australia/ESPN.au.png" />
+  </channel>
+  <channel id="ESPN2.za">
+    <display-name>SuperSport ESPN 2</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Australia/ESPN.au.png" />
+  </channel>
+  <channel id="rushsports1.pk">
+    <display-name>Rush Sports 1</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZJtYKZbIrMzbHNOm8eMkGfrma3RzubqdFX&amp;linkpassword=undefined&amp;size=700x417&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="flowsports.pk">
+    <display-name>Flow Sports</display-name>
+    <icon src="https://cdn.backstage-api.com/?original=backstage-cms-production-uploads%2Fd024d090-cd09-11ea-af59-6fdf202261a6%2Ftheming%2F22341570-16ba-4ec7-9c23-1662cde16ebb%2Ffe623da2-f017-4955-8631-3c861c7f11ed.png" />
+  </channel>
+  <channel id="AstroGrandstand.my">
+    <display-name>Astro Grandstand</display-name>
+    <icon src="https://ptvs.live:443/images/uO9NC4b5HzlRujAnoUeGVXETcUB9ktYuZL2i-OBdWzT8oSBinBMb_JArwGL0CZyBZerOm1HjmWfm2kzdvGyA_g.png" />
+  </channel>
+  <channel id="AstroFootball.my">
+    <display-name>Astro Football</display-name>
+    <icon src="https://ptvs.live:443/images/uO9NC4b5HzlRujAnoUeGVXETcUB9ktYuZL2i-OBdWzT7xUKhpfZwId4dxk7boQFpDn0M6E3FBIEC2O8_Qq0U4Q.png" />
+  </channel>
+  <channel id="AstroPremierLeague.my">
+    <display-name>Astro Premier League</display-name>
+    <icon src="https://ptvs.live:443/images/uO9NC4b5HzlRujAnoUeGVXETcUB9ktYuZL2i-OBdWzQriK00jWlVjHbmPfB67yhbbUgU6bJCbi4WFWK3mftkUw.png" />
+  </channel>
+  <channel id="AstroPremierLeague2.my">
+    <display-name>Astro Premier League 2</display-name>
+    <icon src="https://ptvs.live:443/images/uO9NC4b5HzlRujAnoUeGVXETcUB9ktYuZL2i-OBdWzQriK00jWlVjHbmPfB67yhbiA0duy3IOl4Wc8CqDpztaA.png" />
+  </channel>
+  <channel id="AstroBadminton.my">
+    <display-name>Astro Badminton</display-name>
+    <icon src="https://ptvs.live:443/images/uO9NC4b5HzlRujAnoUeGVXETcUB9ktYuZL2i-OBdWzQEL4kdjnpcvy2vyarq8uVU30OLICzmAJObp5VktkJP7g.png" />
+  </channel>
+  <channel id="AstroCricket.my">
+    <display-name>Astro CricBuzz</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZU0xKZ4ji5BkAs5rSuAFxyluOKfJEmnrkX&amp;linkpassword=&amp;size=850x276&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="AstroCricketPlus.my">
+    <display-name>Astro CricBuzz Plus</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZU0xKZ4ji5BkAs5rSuAFxyluOKfJEmnrkX&amp;linkpassword=&amp;size=850x276&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="AstroCricket.hk">
+    <display-name>NowHK Astro CricBuzz</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZU0xKZ4ji5BkAs5rSuAFxyluOKfJEmnrkX&amp;linkpassword=&amp;size=850x276&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="starzplaycricbuzz1.pk">
+    <display-name>StarzPlay CricBuzz 1</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZU0xKZ4ji5BkAs5rSuAFxyluOKfJEmnrkX&amp;linkpassword=&amp;size=850x276&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="criclife.pk">
+    <display-name>CricLife</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZFspKZ5rWzjVvIXdkLRY8Jug0cR4WSvpCV&amp;linkpassword=&amp;size=2048x572&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="7Adelaide.au">
+    <display-name>Seven AU</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Australia/Seven.au.png" />
+  </channel>
+  <channel id="Channel7BravoMelbourne.au">
+    <display-name>7 Bravo AU</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Australia/7BravoAdelaide.au.png" />
+  </channel>
+  <channel id="7FlixSydney.au">
+    <display-name>7 Flix AU</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Australia/7FlixAdelaide.au.png" />
+  </channel>
+  <channel id="7mateSydney.au">
+    <display-name>7 Mate AU</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Australia/7mate.au.png" />
+  </channel>
+  <channel id="7TWOAdelaide.au">
+    <display-name>7 Two AU</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Australia/7TWO.au.png" />
+  </channel>
+  <channel id="9GemSydney.au">
+    <display-name>9 Gem AU</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Australia/9Gem.au.png" />
+  </channel>
+  <channel id="9GoSydney.au">
+    <display-name>9 Go! AU</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Australia/9Go%21Adelaide.au.png" />
+  </channel>
+  <channel id="9LifeSydney.au">
+    <display-name>9 Life AU</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Australia/9LifeAdelaide.au.png" />
+  </channel>
+  <channel id="SuperSportGrandstand.za">
+    <display-name>SuperSport Grandstand</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/SuperSportGrandstand.za.png" />
+  </channel>
+  <channel id="SuperSportCricket.za">
+    <display-name>SuperSport Cricket</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/SuperSportCricket.za.png" />
+  </channel>
+  <channel id="SuperSportAction.za">
+    <display-name>SuperSport Action</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/SuperSportAction.za.png" />
+  </channel>
+  <channel id="SuperSportVariety1.za">
+    <display-name>SuperSport Variety 1</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/SuperSportVariety1.za.png" />
+  </channel>
+  <channel id="SuperSportVariety2.za">
+    <display-name>SuperSport Variety 2</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/SuperSportVariety2.za.png" />
+  </channel>
+  <channel id="SuperSportVariety3.za">
+    <display-name>SuperSport Variety 3</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/SuperSportVariety3.za.png" />
+  </channel>
+  <channel id="SuperSportVariety4.za">
+    <display-name>SuperSport Variety 4</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/SuperSportVariety4.za.png" />
+  </channel>
+  <channel id="SuperSportRugby.za">
+    <display-name>SuperSport Rugby</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/SuperSportRugby.za.png" />
+  </channel>
+  <channel id="SuperSportTennis.za">
+    <display-name>SuperSport Tennis</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/SuperSportTennis.za.png" />
+  </channel>
+  <channel id="SuperSportBlitz.za">
+    <display-name>SuperSport Blitz</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/SuperSportBlitz.za.png" />
+  </channel>
+  <channel id="SuperSportFootball.za">
+    <display-name>SuperSport Football</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/SuperSportFootball.za.png" />
+  </channel>
+  <channel id="SuperSportPremierLeague.za">
+    <display-name>SuperSport Premier League</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/SuperSportPremierLeague.za.png" />
+  </channel>
+  <channel id="SuperSportGolf.za">
+    <display-name>SuperSport Golf</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/SuperSportGolf.za.png" />
+  </channel>
+  <channel id="SuperSportLaLiga.za">
+    <display-name>SuperSport La Liga</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/SuperSportLaLiga.za.png" />
+  </channel>
+  <channel id="SuperSportMotorsport.za">
+    <display-name>SuperSport Motorsport</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/SuperSportMotorsport.za.png" />
+  </channel>
+  <channel id="SuperSportPSL.za">
+    <display-name>SuperSport PSL</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/SuperSportPSL.za.png" />
+  </channel>
+  <channel id="WWE.za">
+    <display-name>SuperSport WWE Network</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/WWE.za.png" />
+  </channel>
+  <channel id="SuperSportOTT.za">
+    <display-name>SS OTT 1</display-name>
+    <icon src="https://supersport-cms-prod.azureedge.net/media/m1tnc4h4/supersport-ott-1.png" />
+  </channel>
+  <channel id="SuperSportOTT2.za">
+    <display-name>SS OTT 2</display-name>
+    <icon src="https://supersport-cms-prod.azureedge.net/media/ofwjhfg4/supersport-ott-2.png" />
+  </channel>
+  <channel id="SuperSportOTT3.za">
+    <display-name>SS OTT 3</display-name>
+    <icon src="https://supersport-cms-prod.azureedge.net/media/j4zgc2cs/supersport-ott-3.png" />
+  </channel>
+  <channel id="SuperSportOTT4.za">
+    <display-name>SS OTT 4</display-name>
+    <icon src="https://supersport-cms-prod.azureedge.net/media/scofujew/supersport-ott-4.png" />
+  </channel>
+  <channel id="tapmadstream1.pk">
+    <display-name>Tapmad Stream 1</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZQ0TAZpIKJG3pC7WyuQ54XurLsKf9RJvfX&amp;linkpassword=&amp;size=2460x700&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="tamashastream1.pk">
+    <display-name>Tamasha Stream 1</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZe0TAZ4VUePXYN8rSafbQdahHlB5pkov5V&amp;linkpassword=&amp;size=1828x1828&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="mycosports1.pk">
+    <display-name>Myco Sports 1</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZq0TAZlnvq0vTtvdJk2Jn03WJw5LJTn86V&amp;linkpassword=&amp;size=2460x1016&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="kayofoxcricket4kuhd.pk">
+    <display-name>Kayo Fox Cricket 4K UHD</display-name>
+    <icon src="https://iptvboss.xyz/logos/Australia/KayoSports4K.au.png" />
+  </channel>
+  <channel id="TNTSportsUltimate.uk">
+    <display-name>TNT Sports Ultimate • 4K UHD</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/UK/TNTSportsUltimateUHD.uk.png" />
+  </channel>
+  <channel id="SkySportsMainEventUHD.uk">
+    <display-name>Sky Sports Main Event • 4K UHD</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/UK/SkySportsMainEventUHD.uk.png" />
+  </channel>
+  <channel id="SkySportsUltraHD.uk">
+    <display-name>Sky Sports 1 • 4K UHD</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/UK/SkySportsUHD1.png" />
+  </channel>
+  <channel id="SkySportsUltraHD2.uk">
+    <display-name>Sky Sports 2 • 4K UHD</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/UK/SkySportsUHD2.png" />
+  </channel>
+  <channel id="SkySportsF1UHD.uk">
+    <display-name>Sky Sports F1 • 4K UHD</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/UK/SkySportsF1UHD.uk.png" />
+  </channel>
+  <channel id="beinsports4k.qa">
+    <display-name>beIN Sports UHD 4K</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/beinsports/old/stacked/bein-4k-int.png" />
+  </channel>
+  <channel id="NowSports4K.hk">
+    <display-name>Now HK Sports 1 4K UHD</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSports4K.hk.png" />
+  </channel>
+  <channel id="NowSports4K2.hk">
+    <display-name>Now HK Sports 2 4K UHD</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSports4K2.hk.png" />
+  </channel>
+  <channel id="NowSports4K3.hk">
+    <display-name>Now HK Sports 3 4K UHD</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSports4K3.hk.png" />
+  </channel>
+  <channel id="AstroSuperSportUHD.my">
+    <display-name>Astro Sports 4K UHD</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Malaysia/AstroSuperSportUHD.my.png" />
+  </channel>
+  <channel id="star4k.pk">
+    <display-name>Star 4K</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZPLSaZMIdSKdjlYOjBtr1JmIoyej2Ctnqk&amp;linkpassword=&amp;size=528x396&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="TNTSports5.uk">
+    <display-name>TNT Events 5</display-name>
+    <icon src="https://bananamuncher.com:443/images/bZ1R7TY56FRPJQrVdyAVu3zC5Ey_p-ctjEMBjDa5D3G41CBF_8VBuk9ktAI-tEbKROCjg2ZBucT0vAs1CoXyxRGcVjCHSy83gO_VCFHlsfPIj4b3al1W4CZ95Pok4KzuyhKN_0PoyO4sFCR_wa5j1w.png" />
+  </channel>
+  <channel id="TNTSports6.uk">
+    <display-name>TNT Events 6</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/UK/TNTSports6.uk.png" />
+  </channel>
+  <channel id="TNTSports7.uk">
+    <display-name>TNT Events 7</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/UK/TNTSports7.uk.png" />
+  </channel>
+  <channel id="TNTSports8.uk">
+    <display-name>TNT Events 8</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/UK/TNTSports8.uk.png" />
+  </channel>
+  <channel id="TNTSports9.uk">
+    <display-name>TNT Events 9</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/UK/TNTSports9.uk.png" />
+  </channel>
+  <channel id="TNTSports10.uk">
+    <display-name>TNT Events 10</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/UK/TNTSports10.uk.png" />
+  </channel>
+  <channel id="seetvpk.pk">
+    <display-name>See TV PK</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/9/99/SEE_TV_LOGO.png?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original" />
+  </channel>
+  <channel id="ktn.pk">
+    <display-name>KTN</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZ2YStZhUPouVF39yLFIUHepdVh5JW0WpGV&amp;linkpassword=&amp;size=400x212&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="92entertainment.pk">
+    <display-name>92 Entertainment</display-name>
+    <icon src="https://www.lyngsat.com/logo/tv/num/92-entertainment-pk.png" />
+  </channel>
+  <channel id="dunyaentertainment.pk">
+    <display-name>Dunya Entertainment</display-name>
+    <icon src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGE8mkwgRr9XuK2435UJkGd-PDNXpPXppE7dn4qZfB0k55MTXhL7U2t5c&amp;s=10" />
+  </channel>
+  <channel id="express247.pk">
+    <display-name>Express 24/7</display-name>
+    <icon src="https://static.wikia.nocookie.net/logopedia/images/a/a1/Express_24x7_Old.png/revision/latest?cb=20111002144042" />
+  </channel>
+  <channel id="sunnews.pk">
+    <display-name>Sun News</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/en/b/b3/Sun_news_network.png?utm_source=en.wikipedia.org&amp;utm_campaign=index&amp;utm_content=original" />
+  </channel>
+  <channel id="global1.pk">
+    <display-name>Global 1</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/b/bd/Global_logo_2019.png?utm_source=en.wikipedia.org&amp;utm_campaign=index&amp;utm_content=original" />
+  </channel>
+  <channel id="a1tv.pk">
+    <display-name>A1 tv</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/9/98/A1_red_logo.png?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original" />
+  </channel>
+  <channel id="humworld.pk">
+    <display-name>Hum World</display-name>
+    <icon src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR84sPl7EAMNoQZvhaL1gEUMZk5lZFCD_er1g&amp;s" />
+  </channel>
+</tv>
