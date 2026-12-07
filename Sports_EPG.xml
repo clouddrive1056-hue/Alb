@@ -142,72 +142,137 @@
     <desc lang="en">Live Sports</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261207000000 +0500" stop="20261208000000 +0500" channel="TenSports.pk">
+  <programme start="20261207000000 +0500" stop="20261207193000 +0500" channel="TenSports.pk">
     <title lang="en">LIVE</title>
     <desc lang="en">Live Sports</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261208000000 +0500" stop="20261209000000 +0500" channel="TenSports.pk">
+  <programme start="20261207193000 +0500" stop="20261207230000 +0500" channel="TenSports.pk">
+    <title lang="en">ILT20 Season 5 | MI Emirates Vs Gulf Giants</title>
+    <desc lang="en">DP World ILT20 | Match 22 | Abu Dhabi</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261207230000 +0500" stop="20261208193000 +0500" channel="TenSports.pk">
     <title lang="en">LIVE</title>
     <desc lang="en">Live Sports</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261209000000 +0500" stop="20261210000000 +0500" channel="TenSports.pk">
+  <programme start="20261208193000 +0500" stop="20261208230000 +0500" channel="TenSports.pk">
+    <title lang="en">ILT20 Season 5 | Dubai Capitals Vs Sharjah Warriorz</title>
+    <desc lang="en">DP World ILT20 | Match 23 | Dubai</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261208230000 +0500" stop="20261209193000 +0500" channel="TenSports.pk">
     <title lang="en">LIVE</title>
     <desc lang="en">Live Sports</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261210000000 +0500" stop="20261211000000 +0500" channel="TenSports.pk">
+  <programme start="20261209193000 +0500" stop="20261209230000 +0500" channel="TenSports.pk">
+    <title lang="en">ILT20 Season 5 | Sharjah Warriorz Vs Abu Dhabi Knight Riders</title>
+    <desc lang="en">DP World ILT20 | Match 24 | Sharjah</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261209230000 +0500" stop="20261210193000 +0500" channel="TenSports.pk">
     <title lang="en">LIVE</title>
     <desc lang="en">Live Sports</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211000000 +0500" stop="20261212000000 +0500" channel="TenSports.pk">
+  <programme start="20261210193000 +0500" stop="20261210230000 +0500" channel="TenSports.pk">
+    <title lang="en">ILT20 Season 5 | Dubai Capitals Vs Gulf Giants</title>
+    <desc lang="en">DP World ILT20 | Match 25 | Dubai</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261210230000 +0500" stop="20261211193000 +0500" channel="TenSports.pk">
     <title lang="en">LIVE</title>
     <desc lang="en">Live Sports</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261212000000 +0500" stop="20261213000000 +0500" channel="TenSports.pk">
+  <programme start="20261211193000 +0500" stop="20261211230000 +0500" channel="TenSports.pk">
+    <title lang="en">ILT20 Season 5 | Sharjah Warriorz Vs MI Emirates</title>
+    <desc lang="en">DP World ILT20 | Match 26 | Sharjah</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261211230000 +0500" stop="20261212193000 +0500" channel="TenSports.pk">
     <title lang="en">LIVE</title>
     <desc lang="en">Live Sports</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261213000000 +0500" stop="20261214000000 +0500" channel="TenSports.pk">
+  <programme start="20261212193000 +0500" stop="20261212230000 +0500" channel="TenSports.pk">
+    <title lang="en">ILT20 Season 5 | Desert Vipers Vs Abu Dhabi Knight Riders</title>
+    <desc lang="en">DP World ILT20 | Match 27 | Dubai</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212230000 +0500" stop="20261213150000 +0500" channel="TenSports.pk">
     <title lang="en">LIVE</title>
     <desc lang="en">Live Sports</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261214000000 +0500" stop="20261215000000 +0500" channel="TenSports.pk">
+  <programme start="20261213150000 +0500" stop="20261213183000 +0500" channel="TenSports.pk">
+    <title lang="en">ILT20 Season 5 | MI Emirates Vs Dubai Capitals</title>
+    <desc lang="en">DP World ILT20 | Match 28 | Abu Dhabi</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213183000 +0500" stop="20261213193000 +0500" channel="TenSports.pk">
     <title lang="en">LIVE</title>
     <desc lang="en">Live Sports</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261215000000 +0500" stop="20261216000000 +0500" channel="TenSports.pk">
+  <programme start="20261213193000 +0500" stop="20261213230000 +0500" channel="TenSports.pk">
+    <title lang="en">ILT20 Season 5 | Gulf Giants Vs Desert Vipers</title>
+    <desc lang="en">DP World ILT20 | Match 29 | Dubai</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213230000 +0500" stop="20261214193000 +0500" channel="TenSports.pk">
     <title lang="en">LIVE</title>
     <desc lang="en">Live Sports</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261216000000 +0500" stop="20261217000000 +0500" channel="TenSports.pk">
+  <programme start="20261214193000 +0500" stop="20261214230000 +0500" channel="TenSports.pk">
+    <title lang="en">ILT20 Season 5 | Abu Dhabi Knight Riders Vs Dubai Capitals</title>
+    <desc lang="en">DP World ILT20 | Match 30 | Abu Dhabi</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214230000 +0500" stop="20261216193000 +0500" channel="TenSports.pk">
     <title lang="en">LIVE</title>
     <desc lang="en">Live Sports</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261217000000 +0500" stop="20261218000000 +0500" channel="TenSports.pk">
+  <programme start="20261216193000 +0500" stop="20261216230000 +0500" channel="TenSports.pk">
+    <title lang="en">ILT20 Season 5 | Qualifier 1 | Seed 1 Vs Seed 2</title>
+    <desc lang="en">DP World ILT20 | Match 31 | Abu Dhabi</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261216230000 +0500" stop="20261217193000 +0500" channel="TenSports.pk">
     <title lang="en">LIVE</title>
     <desc lang="en">Live Sports</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261218000000 +0500" stop="20261219000000 +0500" channel="TenSports.pk">
+  <programme start="20261217193000 +0500" stop="20261217230000 +0500" channel="TenSports.pk">
+    <title lang="en">ILT20 Season 5 | Eliminator | Seed 3 Vs Seed 4</title>
+    <desc lang="en">DP World ILT20 | Match 32 | Dubai</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261217230000 +0500" stop="20261218193000 +0500" channel="TenSports.pk">
     <title lang="en">LIVE</title>
     <desc lang="en">Live Sports</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219000000 +0500" stop="20261220000000 +0500" channel="TenSports.pk">
+  <programme start="20261218193000 +0500" stop="20261218230000 +0500" channel="TenSports.pk">
+    <title lang="en">ILT20 Season 5 | Qualifier 2 | Loser Of Q1 Vs Winner Of Eliminator</title>
+    <desc lang="en">DP World ILT20 | Match 33 | Sharjah</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261218230000 +0500" stop="20261220193000 +0500" channel="TenSports.pk">
     <title lang="en">LIVE</title>
     <desc lang="en">Live Sports</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261220000000 +0500" stop="20261221000000 +0500" channel="TenSports.pk">
+  <programme start="20261220193000 +0500" stop="20261220230000 +0500" channel="TenSports.pk">
+    <title lang="en">ILT20 Season 5 | Final | Winner Of Q1 Vs Winner Of Q2</title>
+    <desc lang="en">DP World ILT20 | Match 34 | Dubai</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220230000 +0500" stop="20261221000000 +0500" channel="TenSports.pk">
     <title lang="en">LIVE</title>
     <desc lang="en">Live Sports</desc>
     <category lang="en">Sports</category>
