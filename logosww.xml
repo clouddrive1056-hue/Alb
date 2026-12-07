@@ -1,0 +1,1984 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tv generator-info-name="logo-epg-builder">
+  <channel id="HUM News">
+    <display-name>HUM News</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZ5fOIZBJ6PQuqk3a4JPgjL4fn3BQyVbHgV&amp;linkpassword=&amp;size=547x317&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="ARY News">
+    <display-name>ARY News</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZ2fOIZ2IFf6BdW8pLGc5L3Ije89FwXjGKy&amp;linkpassword=&amp;size=180x195&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Dunya News">
+    <display-name>Dunya News</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZ4WStZJ8GQMwnRJCBXAGhVb7KbzHC6IX87&amp;linkpassword=&amp;size=450x313&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Geo News">
+    <display-name>Geo News</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZJYSwZiCFBsY6qyuudP7B8qVh36f0IqlX7&amp;linkpassword=undefined&amp;size=500x722&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="GNN">
+    <display-name>GNN</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZLsStZuK8W1lpmiLkRPPiVwueKk5aLRnBk&amp;linkpassword=&amp;size=300x380&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Public News">
+    <display-name>Public News</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZxF4tZEUscNF6qC0VNvpghNfUhkhCiscAV&amp;linkpassword=&amp;size=1640x720&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="92 News">
+    <display-name>92 News</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZHsStZHrDS2CjfdDBvNasHTtRPD8orl3PX&amp;linkpassword=&amp;size=500x618&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Saama News">
+    <display-name>Saama News</display-name>
+    <icon src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFWtHDvb_VP3vb9d5u87ldojxZuy4f7zEXfxr8QK-ijQ&amp;s" />
+  </channel>
+  <channel id="Express News">
+    <display-name>Express News</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZbsStZ7TBIbet0NbubSyIRmvnwimtz0H77&amp;linkpassword=&amp;size=600x268&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="AAJ News">
+    <display-name>AAJ News</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZHkUIZOCX5UVgoguYIVDNmMzoJpmNX9Dqk&amp;linkpassword=&amp;size=884x1436&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="AbbTak News">
+    <display-name>AbbTak News</display-name>
+    <icon src="https://mir-s3-cdn-cf.behance.net/projects/404/11271017.5481275fe1d26.png" />
+  </channel>
+  <channel id="News One">
+    <display-name>News One</display-name>
+    <icon src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwm0z6ZjTHIpX7jS4E618PBFawnJab4fy25w&amp;usqp=CAU" />
+  </channel>
+  <channel id="Geo Tez">
+    <display-name>Geo Tez</display-name>
+    <icon src="https://geotez.tv/assets/front/images/tez_logo.png" />
+  </channel>
+  <channel id="BOL News">
+    <display-name>BOL News</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZQp4tZVAneAMPuNtYc9HoHxMzggQLQc3A7&amp;linkpassword=&amp;size=1080x1080&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Dawn News">
+    <display-name>Dawn News</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZ6F4tZLq1FRyQIHvbRwExnm2SNdbzgL7iV&amp;linkpassword=&amp;size=1080x1080&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="NEO News">
+    <display-name>NEO News</display-name>
+    <icon src="https://www.neonews.pk/uploads/theme/logo-1666868077.png" />
+  </channel>
+  <channel id="Capital News">
+    <display-name>Capital News</display-name>
+    <icon src="https://capitaltv.pk/assets/logo-md-901eec72.png" />
+  </channel>
+  <channel id="TV Today">
+    <display-name>TV Today</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZoF4tZOlFeBT6LVhFmIBRFW3IyUSbIBLt7&amp;linkpassword=&amp;size=456x443&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="GTV">
+    <display-name>GTV</display-name>
+    <icon src="https://gtvnewshd.com/wp-content/uploads/2023/08/gtv-logo-new-120px-min.png" />
+  </channel>
+  <channel id="Lahore News">
+    <display-name>Lahore News</display-name>
+    <icon src="https://img.onesignal.com/t/290fd5bb-e8a0-4711-9b46-e7ca6c036e45.png" />
+  </channel>
+  <channel id="Lahore Rung">
+    <display-name>Lahore Rung</display-name>
+    <icon src="https://lahorerang.tv/uploads/theme/logo-1751881025.png" />
+  </channel>
+  <channel id="C42">
+    <display-name>C42</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZQWStZHbsBDLUSYt0GT5g0dDDXKb9ntvKy&amp;linkpassword=&amp;size=345x140&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="24 News">
+    <display-name>24 News</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZikUIZiOSo3AEc0w7dfXCHvPFglHKrUzly&amp;linkpassword=&amp;size=200x221&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Time News">
+    <display-name>Time News</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZI7UIZLcbgechPjA4IaSIJBuFxI8Xrzsv7&amp;linkpassword=&amp;size=1248x664&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Suno News">
+    <display-name>Suno News</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZbkUIZq0PiLJTOjAhFqx2N0ahLHY3Nmlk7&amp;linkpassword=&amp;size=1076x879&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Aik News PK">
+    <display-name>Aik News PK</display-name>
+    <icon src="https://www.aiknewshd.tv/assets/img/aik-logo-en.png" />
+  </channel>
+  <channel id="Chaupaal News">
+    <display-name>Chaupaal News</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/a/a1/CHAUPAL_LOGO.png" />
+  </channel>
+  <channel id="AsiaOne News">
+    <display-name>AsiaOne News</display-name>
+    <icon src="https://static.wikia.nocookie.net/logopedia/images/a/a8/AsiaOne_logo.svg/revision/latest?cb=20210809145456" />
+  </channel>
+  <channel id="ARY World">
+    <display-name>ARY World</display-name>
+    <icon src="https://static.wikia.nocookie.net/logopedia/images/f/ff/ARY_News.png/revision/latest?cb=20111001144016" />
+  </channel>
+  <channel id="AL Jazeera">
+    <display-name>AL Jazeera</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/UK/AlJazeeraEnglish.uk.png" />
+  </channel>
+  <channel id="DW News">
+    <display-name>DW News</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Poland/DW-DE.pl.png" />
+  </channel>
+  <channel id="TRT World">
+    <display-name>TRT World</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZY1nAZOnVtY1Hp8C0YdpBetTDF1HzDBehk&amp;linkpassword=&amp;size=2048x270&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="M News">
+    <display-name>M News</display-name>
+    <icon src="https://mnews.pk/wp-content/uploads/2025/10/mnews-logo-news.png" />
+  </channel>
+  <channel id="Aur News">
+    <display-name>Aur News</display-name>
+    <icon src="https://pbs.twimg.com/profile_images/1560245569964097536/0mCbppYO_400x400.jpg" />
+  </channel>
+  <channel id="Such News">
+    <display-name>Such News</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZOkUIZ4UxlQYHA078anU3LsG9aA8l29l6V&amp;linkpassword=&amp;size=233x250&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="PTV News">
+    <display-name>PTV News</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZJWStZaKFzSY941JRpuvtMKriRlyYl1zhk&amp;linkpassword=&amp;size=400x342&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="PTV World">
+    <display-name>PTV World</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZxmStZ0VNvfdw7TSSHyjTKHgNhvSN67RJ7&amp;linkpassword=&amp;size=500x435&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="PTV Global">
+    <display-name>PTV Global</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZRWStZ04aNBNFrdihUGdfHmrDMCVVdSTiV&amp;linkpassword=&amp;size=450x388&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="PTV National">
+    <display-name>PTV National</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZ2AmwZX9DwVkyQROR2dwshubKp55CNajHy&amp;linkpassword=undefined&amp;size=200x88&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Discover Pakistan">
+    <display-name>Discover Pakistan</display-name>
+    <icon src="https://www.discoverpakistan.tv/assets/dp-logo-DEj6gG6U.png" />
+  </channel>
+  <channel id="Geo Entertainment">
+    <display-name>Geo Entertainment</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZgRxKZrq4saM6tBn0nI3OI0Qtz1J3NdOLk&amp;linkpassword=undefined&amp;size=400x366&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="ARY Digital">
+    <display-name>ARY Digital</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZrhuKZUuBhEqGEG9Xb7yBb90P0W7USOlqk&amp;linkpassword=undefined&amp;size=300x242&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="HUM TV">
+    <display-name>HUM TV</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZR4xKZzahuTFtKmnb3eyj0AlrWNQMOTFXy&amp;linkpassword=undefined&amp;size=350x298&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Green Entertainment">
+    <display-name>Green Entertainment</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZpmLtZJjWN6QY34rX3Ugh6ASl0GuTRkxW7&amp;linkpassword=&amp;size=602x292&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Geo Kahani">
+    <display-name>Geo Kahani</display-name>
+    <icon src="https://s9.gifyu.com/images/SFxdh.png" />
+  </channel>
+  <channel id="ARY Zindagi">
+    <display-name>ARY Zindagi</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZeeuKZlNeMI2eFpMHFcm8D91yO8HAS26jk&amp;linkpassword=undefined&amp;size=800x450&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="HUM Masala">
+    <display-name>HUM Masala</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZl1QIZxsEGLnjNb653Fc2b8qwDmf4xYgiy&amp;linkpassword=&amp;size=1024x1024&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="HUM Sitaray">
+    <display-name>HUM Sitaray</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZPeuKZTKRu4jD4rFHa5MUppi321f5O32lX&amp;linkpassword=undefined&amp;size=800x450&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="PTV Home">
+    <display-name>PTV Home</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZdmStZ6HNa760NdmVIwFME5je9T4RHCehV&amp;linkpassword=&amp;size=400x359&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="IN Plus">
+    <display-name>IN Plus</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZV4StZ9J621Mt1TOki45n7pzAfSLYWQY7V&amp;linkpassword=&amp;size=900x900&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="SAB TV">
+    <display-name>SAB TV</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZE4StZGslBsJFNhVJhWjaIeSJUSLoiUy4y&amp;linkpassword=&amp;size=500x500&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="ATV">
+    <display-name>ATV</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZJ0NtZYjjj4KkM1dmPoYkoEJzCDhJgEfay&amp;linkpassword=&amp;size=1080x1288&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="AUR Life">
+    <display-name>AUR Life</display-name>
+    <icon src="https://aur.tv/wp-content/uploads/2021/12/aur-network-1455x1536.png" />
+  </channel>
+  <channel id="AAN TV">
+    <display-name>AAN TV</display-name>
+    <icon src="https://play-lh.googleusercontent.com/f6hUDFwl7zmfsvxfDj2hqWkfv2sPYpycb_WBDBGSMoNCrGzhpC9MHg9ygYK8nKgTDLMK=w240-h480-rw" />
+  </channel>
+  <channel id="MUN TV">
+    <display-name>MUN TV</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZgYStZAtPKSqx8RGf4y6P6QIPfKy2YY9Dk&amp;linkpassword=&amp;size=500x280&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="LTN Family PK">
+    <display-name>LTN Family PK</display-name>
+    <icon src="https://i.imgur.com/n4CenYn.png" />
+  </channel>
+  <channel id="TV One">
+    <display-name>TV One</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZMQStZG7d57SvjAfLQqePjq3orR5pyvpk0&amp;linkpassword=&amp;size=512x193&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Express Ent">
+    <display-name>Express Ent</display-name>
+    <icon src="https://static.wikia.nocookie.net/logopedia/images/e/e8/Express_Entertainment.png/revision/latest?cb=20111226120553" />
+  </channel>
+  <channel id="Apna TV">
+    <display-name>Apna TV</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZCQStZUr6vU8CbfgVNV2RvXmbDphemK6ek&amp;linkpassword=&amp;size=300x300&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Aaj Entertainment">
+    <display-name>Aaj Entertainment</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZnQStZ6Qdin81YsWVCz6l6kb754LU4fQay&amp;linkpassword=&amp;size=142x222&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="M Entertainment">
+    <display-name>M Entertainment</display-name>
+    <icon src="https://play-lh.googleusercontent.com/Jv8t6V_SSttutRDDcWo3GcGWYCy8SQxSkjFj037kGA_uc3KZE9AkQ4eSFI_xZoSsOqxcGlbBHY6CyZULUYUfHA" />
+  </channel>
+  <channel id="M World">
+    <display-name>M World</display-name>
+    <icon src="https://play-lh.googleusercontent.com/h8eGGBxmbvPB2lTe23q8mrVwnqhtW8AQiF7ZaQKQbi_XCDwXEuTU989vEkOJwreui-DBJZ2tS7yS7-rtzjHEzxs=w240-h480-rw" />
+  </channel>
+  <channel id="A Plus">
+    <display-name>A Plus</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/en/5/5b/A-Plus_TV_Logo.png" />
+  </channel>
+  <channel id="ARY Family">
+    <display-name>ARY Family</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZxy6KZdtkCxcpjhMzRxQAcHC7Dy5gnEV57&amp;linkpassword=&amp;size=300x242&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Cartoon Network Urdu">
+    <display-name>Cartoon Network Urdu</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZGXUIZkOGmXkfOYq4oj031N1HOUmyykCVV&amp;linkpassword=&amp;size=512x307&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Kids Zone">
+    <display-name>Kids Zone</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZNH4tZLLqI4b8K2Kb9d9HKEFmsWz1K1udy&amp;linkpassword=&amp;size=900x900&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Planet Fun Kids PK">
+    <display-name>Planet Fun Kids PK</display-name>
+    <icon src="https://static.wikia.nocookie.net/logopedia/images/4/47/PlanetFun_logo_last.png/revision/latest/scale-to-width-down/200?cb=20230115174146" />
+  </channel>
+  <channel id="Minimax">
+    <display-name>Minimax</display-name>
+    <icon src="https://static.wikia.nocookie.net/logopedia/images/5/54/Minimax_2021.png/revision/latest?cb=20210701112736" />
+  </channel>
+  <channel id="Baby TV PK">
+    <display-name>Baby TV PK</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/en/thumb/b/bc/BabyTV_logo.png/250px-BabyTV_logo.png" />
+  </channel>
+  <channel id="Disney Hindi">
+    <display-name>Disney Hindi</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZtsnAZjUFu12u9K8594VV1vse1d4BrqWUX&amp;linkpassword=&amp;size=220x98&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Disney Jnr Hindi">
+    <display-name>Disney Jnr Hindi</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZvsnAZ6hoavi8oMeXnmf5TpevgaQKdpvMV&amp;linkpassword=&amp;size=512x154&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Nick Hindi">
+    <display-name>Nick Hindi</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZhsnAZ4VauDFTFvGzitdrz1ubqn7KfJcKy&amp;linkpassword=&amp;size=512x217&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Pogo">
+    <display-name>Pogo</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZ9VUIZLHlNoCf6VmpamA3VCMWUzyGlxoX0&amp;linkpassword=&amp;size=249x60&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Hungama">
+    <display-name>Hungama</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZ4VUIZ7ohLYmyIi8BD4BWdxAr7AHg7xetk&amp;linkpassword=&amp;size=512x431&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Sonic">
+    <display-name>Sonic</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZVDnAZwnRS0O38pcV2QUtyp3HWUQYKHgqy&amp;linkpassword=&amp;size=512x199&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Sony Yay Kids">
+    <display-name>Sony Yay Kids</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZiWnAZf4DOEPA0AsukMDuSw4xTgBitDbQk&amp;linkpassword=&amp;size=150x150&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Discovery Kids">
+    <display-name>Discovery Kids</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZyDnAZGkBYzIC7DML6K1ivstpimp0EstGX&amp;linkpassword=&amp;size=512x459&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Wow Kidz">
+    <display-name>Wow Kidz</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZ4snAZx8avGnkF815DfRtc9HfzikNnbcvk&amp;linkpassword=&amp;size=1024x1024&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Motu Patlu">
+    <display-name>Motu Patlu</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZ9DnAZCSxE744KrMLDJwpYmJhyUuu4iynk&amp;linkpassword=&amp;size=300x250&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Mr Bean">
+    <display-name>Mr Bean</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZbDnAZWX0Rp3WhoJBcrB3tNFzdgkdjP7Mk&amp;linkpassword=&amp;size=1024x1024&amp;crop=0&amp;type=auto56" />
+  </channel>
+  <channel id="Looney Tunes">
+    <display-name>Looney Tunes</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZsDnAZ3UY8rXdlNLzvnmsvtxmgQ8h2rxik&amp;linkpassword=&amp;size=180x288&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Tom and Jerry">
+    <display-name>Tom and Jerry</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZ2DnAZ9X5PryFsEjfWmUIgTQQlqby9U3vV&amp;linkpassword=&amp;size=250x53&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Animal Planet">
+    <display-name>Animal Planet</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/UK/AnimalPlanet.uk.png" />
+  </channel>
+  <channel id="Nat Geo">
+    <display-name>Nat Geo</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZADnAZqcwWsEOAMQyTIsd6zj1Eg060M8Ny&amp;linkpassword=&amp;size=512x151&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Discovery">
+    <display-name>Discovery</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZxDnAZvdCQ0zY6UDY6zg343c9jimKpMEj7&amp;linkpassword=&amp;size=512x106&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Sony BBC Earth">
+    <display-name>Sony BBC Earth</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZbz4tZ7Qob2fQ3ezHhbxLnNi8MM86pGkmV&amp;linkpassword=&amp;size=981x1001&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="PTV Sports">
+    <display-name>PTV Sports</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZXQSwZIwyJlrjcR47NfCxe8kWb6fYpYYDy&amp;linkpassword=undefined&amp;size=400x356&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Ten Sports">
+    <display-name>Ten Sports</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZbQSwZsoPpvwKp48bVzqA3dWFkzJi7ybLX&amp;linkpassword=undefined&amp;size=1000x219&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Geo Super">
+    <display-name>Geo Super</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZbxuKZVYlD0AyT72y4IunaW0Sz2SybUt6k&amp;linkpassword=undefined&amp;size=300x309&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="A Sports">
+    <display-name>A Sports</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZnC6qZcypIrhtAhKyghvIQzwMuHyCIvpUX&amp;linkpassword=&amp;size=1080x1080&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="M Sports">
+    <display-name>M Sports</display-name>
+    <icon src="https://msports.pk/wp-content/uploads/2026/02/m-sports-300.png" />
+  </channel>
+  <channel id="Fast Sports">
+    <display-name>Fast Sports</display-name>
+    <icon src="https://www.fastsports.tv/wp-content/uploads/2024/06/cropped-fs_logo.png" />
+  </channel>
+  <channel id="Willow Cricket">
+    <display-name>Willow Cricket</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZcVxKZfG4rJsLFHlhroYw0CrUs5h4iBc37&amp;linkpassword=undefined&amp;size=850x290&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Willow Cricket 2">
+    <display-name>Willow Cricket 2</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZxVxKZov6V3fNMAMXNTbe4cW8el0p4Mqry&amp;linkpassword=undefined&amp;size=900x261&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Willow Sports">
+    <display-name>Willow Sports</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZB9YKZbvL8U70ec6FsHY8ffWIlMFEJBm4k&amp;linkpassword=undefined&amp;size=900x274&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Cricket Gold">
+    <display-name>Cricket Gold</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZwqYKZKvMw5TuhAqVPjC4zPRTiOQ2II9yX&amp;linkpassword=&amp;size=750x305&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Fox Sports 501">
+    <display-name>Fox Sports 501</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZtLSwZmO6sXWSRdzyTLmmdSrhOJ4UBXHAX&amp;linkpassword=undefined&amp;size=583x800&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Fox Sports 502">
+    <display-name>Fox Sports 502</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Australia/NSW-SydneyFOXLEAGUE.au.png" />
+  </channel>
+  <channel id="Fox Sports 503">
+    <display-name>Fox Sports 503</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Australia/NSW-SydneyFOXSPORTS503.au.png" />
+  </channel>
+  <channel id="Fox Sports 504">
+    <display-name>Fox Sports 504</display-name>
+    <icon src="http://b1gchlogos.xyz/wp-content/uploads/2023/06/Fox-Sports-4.png" />
+  </channel>
+  <channel id="Fox Sports 505">
+    <display-name>Fox Sports 505</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Australia/NSW-SydneyFOXSPORTS505.au.png" />
+  </channel>
+  <channel id="Fox Sports 506">
+    <display-name>Fox Sports 506</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Australia/NSW-SydneyFOXSPORTS506.au.png" />
+  </channel>
+  <channel id="Fox Sports 507">
+    <display-name>Fox Sports 507</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Australia/NSW-SydneyFOXSPORTSMORE.au.png" />
+  </channel>
+  <channel id="Fox Sports News">
+    <display-name>Fox Sports News</display-name>
+    <icon src="https://ptvs.live:443/images/eGqxKQFYBvdaZ1gtJTHXn3__f_UJtVvPOz2YTaguvNlJ4uAbeVMMi22xqBg3HTwNooM98vonCeXFyzvyNi8O8A.png" />
+  </channel>
+  <channel id="Sky Sports+">
+    <display-name>Sky Sports+</display-name>
+    <icon src="https://bananamuncher.com:443/images/bZ1R7TY56FRPJQrVdyAVu3zC5Ey_p-ctjEMBjDa5D3G41CBF_8VBuk9ktAI-tEbKQ9VdhH9TJ8Rh8Pr3KR15sAXyYt4tVWXbj4rhLKS4ZALCX2rzDQpJnDZioClbFRf8UwJvQTK6uEJO5QqWZ5v9CIRZ1JWqhcEX1xXAtVX6LjRxNozIk3C7fFUwAx2azqUW.png" />
+  </channel>
+  <channel id="Sky Sports Main Event">
+    <display-name>Sky Sports Main Event</display-name>
+    <icon src="https://bananamuncher.com:443/images/bZ1R7TY56FRPJQrVdyAVu3zC5Ey_p-ctjEMBjDa5D3G41CBF_8VBuk9ktAI-tEbKQ9VdhH9TJ8Rh8Pr3KR15sAXyYt4tVWXbj4rhLKS4ZAKZ7CrFGxnFSLJy8_qPjyE_skbo7Z90of3Zq1Ccc2UQYT_9kNuiaxtnHIx-R6ZUh-_qkXCp9Qv91u2Q24YYTvOk.png" />
+  </channel>
+  <channel id="Sky Sports Cricket">
+    <display-name>Sky Sports Cricket</display-name>
+    <icon src="https://bananamuncher.com:443/images/bZ1R7TY56FRPJQrVdyAVu3zC5Ey_p-ctjEMBjDa5D3G41CBF_8VBuk9ktAI-tEbKQ9VdhH9TJ8Rh8Pr3KR15sAXyYt4tVWXbj4rhLKS4ZALlCTXxaS8fu9REAkb1WUNRNHZ1j8tscS907d0EZGmeaAucEyGI0MggjBuqiHj6VVrAzQHIGuw36pIzCLLVX5zI.png" />
+  </channel>
+  <channel id="Sky Sports Football">
+    <display-name>Sky Sports Football</display-name>
+    <icon src="https://bananamuncher.com:443/images/bZ1R7TY56FRPJQrVdyAVu3zC5Ey_p-ctjEMBjDa5D3G41CBF_8VBuk9ktAI-tEbKQ9VdhH9TJ8Rh8Pr3KR15sAXyYt4tVWXbj4rhLKS4ZALG03Y24gSs38p5Vkniv5yUoeFhx1I0YaLVYEc1EzqehGXrcpw4Czu_UU0tjoGXDbIoZO1xQgxOec8adMGwWzE4.png" />
+  </channel>
+  <channel id="Sky Sports Premier League">
+    <display-name>Sky Sports Premier League</display-name>
+    <icon src="https://bananamuncher.com:443/images/bZ1R7TY56FRPJQrVdyAVu3zC5Ey_p-ctjEMBjDa5D3G41CBF_8VBuk9ktAI-tEbKQ9VdhH9TJ8Rh8Pr3KR15sAXyYt4tVWXbj4rhLKS4ZAKKb3F5Ae5gnEWV1FhR9y-W5pYxm6IYrljeI_wZwDkHxQj43ZRAxI0TaH-R9tbdfWVAzW-VQ-4xtluFcLBnsuRw.png" />
+  </channel>
+  <channel id="Sky Sports Golf">
+    <display-name>Sky Sports Golf</display-name>
+    <icon src="https://bananamuncher.com:443/images/bZ1R7TY56FRPJQrVdyAVu3zC5Ey_p-ctjEMBjDa5D3G41CBF_8VBuk9ktAI-tEbKQ9VdhH9TJ8Rh8Pr3KR15sAXyYt4tVWXbj4rhLKS4ZAIUs9D1YGxVT1ORP4V8r4MKoeLLpkwnJEiOPBkdxITE87UyAsgT4viPR0GzNH--Gd3_JncUugljR9Aw39pID2n5.png" />
+  </channel>
+  <channel id="Sky Sports Tennis">
+    <display-name>Sky Sports Tennis</display-name>
+    <icon src="https://bananamuncher.com:443/images/bZ1R7TY56FRPJQrVdyAVu3zC5Ey_p-ctjEMBjDa5D3G41CBF_8VBuk9ktAI-tEbKQ9VdhH9TJ8Rh8Pr3KR15sAXyYt4tVWXbj4rhLKS4ZAJ01Ur93XkXRmw9XiPXFF3IKT-GGvuFuEyWm7izpy6rIAp-zbEpNRImPLVW2hHmBFlnxVPmsqZisircJ6Vd7EYh.png" />
+  </channel>
+  <channel id="Sky Sports News">
+    <display-name>Sky Sports News</display-name>
+    <icon src="https://bananamuncher.com:443/images/bZ1R7TY56FRPJQrVdyAVu3zC5Ey_p-ctjEMBjDa5D3G41CBF_8VBuk9ktAI-tEbKQ9VdhH9TJ8Rh8Pr3KR15sAXyYt4tVWXbj4rhLKS4ZALVFuSqzgFuI4wjQ3IYlmx0eeEslkaCsu-bXK51g7w3S-Qb8Cy807HPgwr0RQX8bl7fVG7X1czX9jsjo0Zx-d3D.png" />
+  </channel>
+  <channel id="Sky Sports Action">
+    <display-name>Sky Sports Action</display-name>
+    <icon src="https://bananamuncher.com:443/images/bZ1R7TY56FRPJQrVdyAVu3zC5Ey_p-ctjEMBjDa5D3G41CBF_8VBuk9ktAI-tEbKQ9VdhH9TJ8Rh8Pr3KR15sAXyYt4tVWXbj4rhLKS4ZAKl91n3X0VXlATLC5mKXlj2_NlxsoTmACFXCOY3g1VgMDOrc6rUlHHph6gECQjfBI9kduCUkTiMt-6YLe5MeXD_.png" />
+  </channel>
+  <channel id="Sky Sports Racing">
+    <display-name>Sky Sports Racing</display-name>
+    <icon src="https://bananamuncher.com:443/images/bZ1R7TY56FRPJQrVdyAVu3zC5Ey_p-ctjEMBjDa5D3G41CBF_8VBuk9ktAI-tEbKQ9VdhH9TJ8Rh8Pr3KR15sAXyYt4tVWXbj4rhLKS4ZALjdYWNeRgMNo7rKsvs6iTLPWuBOKXP9_XAFUB4YS9uC5VICEnoJ5kSbiYRN3ADf8HXAds6vfqJOP7THzHXnr4k.png" />
+  </channel>
+  <channel id="Sky Sports F1">
+    <display-name>Sky Sports F1</display-name>
+    <icon src="https://bananamuncher.com:443/images/bZ1R7TY56FRPJQrVdyAVu3zC5Ey_p-ctjEMBjDa5D3G41CBF_8VBuk9ktAI-tEbKQ9VdhH9TJ8Rh8Pr3KR15sAXyYt4tVWXbj4rhLKS4ZALeM6JenHjzMCyo5ohZSaw51G1AzVwTUt4SZEZnj4ypO3RmVcL4upVNrjMsMSXtA3eb_aRfdgaPas-25AFa14vp.png" />
+  </channel>
+  <channel id="Sky Sports Mix">
+    <display-name>Sky Sports Mix</display-name>
+    <icon src="https://bananamuncher.com:443/images/bZ1R7TY56FRPJQrVdyAVu3zC5Ey_p-ctjEMBjDa5D3G41CBF_8VBuk9ktAI-tEbKQ9VdhH9TJ8Rh8Pr3KR15sAXyYt4tVWXbj4rhLKS4ZAL37FP6A9aMlbB3L7ksk3_d576RpB4TN2VSA0HLFBgEzLvpiHmGNY5zXSPQ4MBuZtTrB5hPtzWOGSWL-vw1_q-7.png" />
+  </channel>
+  <channel id="Sky Sport 1 NZ">
+    <display-name>Sky Sport 1 NZ</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/New_Zealand/SkySport1.nz.png" />
+  </channel>
+  <channel id="Sky Sport 2 NZ">
+    <display-name>Sky Sport 2 NZ</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/New_Zealand/SkySport2.nz.png" />
+  </channel>
+  <channel id="Sky Sport 3 NZ">
+    <display-name>Sky Sport 3 NZ</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/New_Zealand/SkySport3.nz.png" />
+  </channel>
+  <channel id="Sky Sport 4 NZ">
+    <display-name>Sky Sport 4 NZ</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/New_Zealand/SkySport4.nz.png" />
+  </channel>
+  <channel id="Sky Sport 5 NZ">
+    <display-name>Sky Sport 5 NZ</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/New_Zealand/SkySport5.nz.png" />
+  </channel>
+  <channel id="Sky Sport 6 NZ">
+    <display-name>Sky Sport 6 NZ</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/New_Zealand/SkySport6.nz.png" />
+  </channel>
+  <channel id="Sky Sport 7 NZ">
+    <display-name>Sky Sport 7 NZ</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/New_Zealand/SkySport7.nz.png" />
+  </channel>
+  <channel id="Sky Sport 8 NZ">
+    <display-name>Sky Sport 8 NZ</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/New_Zealand/SkySportPremierLeague.nz.png" />
+  </channel>
+  <channel id="Sky Sport 9 NZ">
+    <display-name>Sky Sport 9 NZ</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/New_Zealand/SkySport9.nz.png" />
+  </channel>
+  <channel id="Sky Sport Select NZ">
+    <display-name>Sky Sport Select NZ</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/New_Zealand/SkySportSelect.nz.png" />
+  </channel>
+  <channel id="TNT Sports 1">
+    <display-name>TNT Sports 1</display-name>
+    <icon src="https://bananamuncher.com:443/images/bZ1R7TY56FRPJQrVdyAVu3zC5Ey_p-ctjEMBjDa5D3G41CBF_8VBuk9ktAI-tEbKROCjg2ZBucT0vAs1CoXyxRGcVjCHSy83gO_VCFHlsfM8j3UZYnONiVPw7XWz7_UOxELRUX6lSKVPhbo6CkXYeg.png" />
+  </channel>
+  <channel id="TNT Sports 2">
+    <display-name>TNT Sports 2</display-name>
+    <icon src="https://bananamuncher.com:443/images/bZ1R7TY56FRPJQrVdyAVu3zC5Ey_p-ctjEMBjDa5D3G41CBF_8VBuk9ktAI-tEbKROCjg2ZBucT0vAs1CoXyxRGcVjCHSy83gO_VCFHlsfMBBkvz4MLVicqchJKXsxx8nZi5Q4-L-_3LGckdgw8nvA.png" />
+  </channel>
+  <channel id="TNT Sports 3">
+    <display-name>TNT Sports 3</display-name>
+    <icon src="https://bananamuncher.com:443/images/bZ1R7TY56FRPJQrVdyAVu3zC5Ey_p-ctjEMBjDa5D3G41CBF_8VBuk9ktAI-tEbKROCjg2ZBucT0vAs1CoXyxRGcVjCHSy83gO_VCFHlsfME3em5D-hBHHfvxCa1U2M_Oytj6CNQ91lVjbK6gORWqQ.png" />
+  </channel>
+  <channel id="TNT Sports 4">
+    <display-name>TNT Sports 4</display-name>
+    <icon src="https://bananamuncher.com:443/images/bZ1R7TY56FRPJQrVdyAVu3zC5Ey_p-ctjEMBjDa5D3G41CBF_8VBuk9ktAI-tEbKROCjg2ZBucT0vAs1CoXyxRGcVjCHSy83gO_VCFHlsfPIj4b3al1W4CZ95Pok4KzuyhKN_0PoyO4sFCR_wa5j1w.png" />
+  </channel>
+  <channel id="Sony Sports 1">
+    <display-name>Sony Sports 1</display-name>
+    <icon src="https://i.imgur.com/hWo7Ba4.png" />
+  </channel>
+  <channel id="Sony Sports 2">
+    <display-name>Sony Sports 2</display-name>
+    <icon src="https://i.imgur.com/W96KVqu.png" />
+  </channel>
+  <channel id="Sony Sports 3">
+    <display-name>Sony Sports 3</display-name>
+    <icon src="https://i.imgur.com/vG19HxD.png" />
+  </channel>
+  <channel id="Sony Sports 4">
+    <display-name>Sony Sports 4</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-ten-4-in.png" />
+  </channel>
+  <channel id="Sony Sports 5">
+    <display-name>Sony Sports 5</display-name>
+    <icon src="https://i.imgur.com/40BbQUd.png" />
+  </channel>
+  <channel id="Star Sports 1 English">
+    <display-name>Star Sports 1 English</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZMjuKZSLY5pAb156JNHp6kvutm1kAiTHmk&amp;linkpassword=&amp;size=800x450&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Star Sports 1 Hindi">
+    <display-name>Star Sports 1 Hindi</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZMjuKZSLY5pAb156JNHp6kvutm1kAiTHmk&amp;linkpassword=&amp;size=800x450&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Star Sports 1 Select">
+    <display-name>Star Sports 1 Select</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZMjuKZSLY5pAb156JNHp6kvutm1kAiTHmk&amp;linkpassword=&amp;size=800x450&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Star Sports 2 English">
+    <display-name>Star Sports 2 English</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZ5fuKZpCF1qbK2S2mnjDaTffyXHuBeCCI7&amp;linkpassword=&amp;size=800x450&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Star Sports 2 Hindi">
+    <display-name>Star Sports 2 Hindi</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZ5fuKZpCF1qbK2S2mnjDaTffyXHuBeCCI7&amp;linkpassword=&amp;size=800x450&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Star Sports 2 Select">
+    <display-name>Star Sports 2 Select</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZ5fuKZpCF1qbK2S2mnjDaTffyXHuBeCCI7&amp;linkpassword=&amp;size=800x450&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Star Sports 3">
+    <display-name>Star Sports 3</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZhfuKZswjNHuqAU8QMc43OavH0bhfnQDYV&amp;linkpassword=&amp;size=800x450&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Unite8 Sports 1">
+    <display-name>Unite8 Sports 1</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZq6KcZ7dSSaqffdR8CEBq0aEBvABWUEMzX&amp;linkpassword=&amp;size=1944x711&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Unite8 Sports 2">
+    <display-name>Unite8 Sports 2</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZO6KcZv8VRJROehXHki3MOyWagNmuGxMwV&amp;linkpassword=&amp;size=2400x948&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Papare Sports">
+    <display-name>Papare Sports</display-name>
+    <icon src="https://www.thepapare.com/wp-content/uploads/Logo-01.png" />
+  </channel>
+  <channel id="T Sports">
+    <display-name>T Sports</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZA9iKZOXGpXhN5mbfVrmwhoAieg8d05wCV&amp;linkpassword=undefined&amp;size=1500x651&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Eurosport">
+    <display-name>Eurosport</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/f/f6/Tv-channel_%E2%94%82_eurosport_1.png?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original" />
+  </channel>
+  <channel id="Ten Cricket SL">
+    <display-name>Ten Cricket SL</display-name>
+    <icon src="https://static.wikia.nocookie.net/logopedia/images/7/74/TEN_Cricket.png/revision/latest/scale-to-width-down/300?cb=20110926151853" />
+  </channel>
+  <channel id="Hub Sports 1">
+    <display-name>Hub Sports 1</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/HubSports1.sg.png" />
+  </channel>
+  <channel id="Hub Sports 2">
+    <display-name>Hub Sports 2</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/HubSports2.sg.png" />
+  </channel>
+  <channel id="Hub Sports 3">
+    <display-name>Hub Sports 3</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/HubSports3.sg.png" />
+  </channel>
+  <channel id="Hub Sports 4">
+    <display-name>Hub Sports 4</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/HubSports4.sg.png" />
+  </channel>
+  <channel id="Hub Sports 5">
+    <display-name>Hub Sports 5</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/HubSports5.sg.png" />
+  </channel>
+  <channel id="beIN Sports Global">
+    <display-name>beIN Sports Global</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/beinsports/old/stacked/bein-sports-int.png" />
+  </channel>
+  <channel id="beIN Sports News">
+    <display-name>beIN Sports News</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/beinsports/old/stacked/bein-sports-news-arabic-int.png" />
+  </channel>
+  <channel id="beIN Sports 1">
+    <display-name>beIN Sports 1</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/beinsports/old/stacked/bein-sports-1-int.png" />
+  </channel>
+  <channel id="beIN Sports 2">
+    <display-name>beIN Sports 2</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/beinsports/old/stacked/bein-sports-2-int.png" />
+  </channel>
+  <channel id="beIN Sports 3">
+    <display-name>beIN Sports 3</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/beinsports/old/stacked/bein-sports-3-int.png" />
+  </channel>
+  <channel id="beIN Sports 4">
+    <display-name>beIN Sports 4</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/beinsports/old/stacked/bein-sports-4-int.png" />
+  </channel>
+  <channel id="beIN Sports 5">
+    <display-name>beIN Sports 5</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/beinsports/old/stacked/bein-sports-5-int.png" />
+  </channel>
+  <channel id="beIN Sports 6">
+    <display-name>beIN Sports 6</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/beinsports/old/stacked/bein-sports-6-int.png" />
+  </channel>
+  <channel id="beIN Sports 7">
+    <display-name>beIN Sports 7</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/beinsports/old/stacked/bein-sports-7-int.png" />
+  </channel>
+  <channel id="beIN Sports 8">
+    <display-name>beIN Sports 8</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/beinsports/old/stacked/bein-sports-8-int.png" />
+  </channel>
+  <channel id="beIN Sports 9">
+    <display-name>beIN Sports 9</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/beinsports/old/stacked/bein-sports-9-int.png" />
+  </channel>
+  <channel id="beIN Sports 1 English">
+    <display-name>beIN Sports 1 English</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-1-english-mea.png" />
+  </channel>
+  <channel id="beIN Sports 2 English">
+    <display-name>beIN Sports 2 English</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-2-english-mea.png" />
+  </channel>
+  <channel id="beIN Sports 1 French">
+    <display-name>beIN Sports 1 French</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-1-french-mea.png" />
+  </channel>
+  <channel id="beIN Sports 2 French">
+    <display-name>beIN Sports 2 French</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/bein-sports/bein-sports-2-french-mea.png" />
+  </channel>
+  <channel id="beIN Sports AFC">
+    <display-name>beIN Sports AFC</display-name>
+    <icon src="https://s9.gifyu.com/images/SFkOl.png" />
+  </channel>
+  <channel id="NowHK beIN 1">
+    <display-name>NowHK beIN 1</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/beINSPORTS1.hk.png" />
+  </channel>
+  <channel id="NowHK beIN 2">
+    <display-name>NowHK beIN 2</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/beINSPORTS2.hk.png" />
+  </channel>
+  <channel id="NowHK beIN 3">
+    <display-name>NowHK beIN 3</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/beINSPORTS3.hk.png" />
+  </channel>
+  <channel id="NowHK beIN 4">
+    <display-name>NowHK beIN 4</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/beINSPORTS4.hk.png" />
+  </channel>
+  <channel id="NowHK beIN 5">
+    <display-name>NowHK beIN 5</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/beINSPORTS5.hk.png" />
+  </channel>
+  <channel id="NowHK beIN 6">
+    <display-name>NowHK beIN 6</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/beINSPORTS6.hk.png" />
+  </channel>
+  <channel id="NowHK Golf 2">
+    <display-name>NowHK Golf 2</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowGolf2.hk.png" />
+  </channel>
+  <channel id="NowHK Golf 3">
+    <display-name>NowHK Golf 3</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowGolf3.hk.png" />
+  </channel>
+  <channel id="NowHK PL TV">
+    <display-name>NowHK PL TV</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSportsPremierLeagueTV.hk.png" />
+  </channel>
+  <channel id="NowHK PL 1">
+    <display-name>NowHK PL 1</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSportsPremierLeague1.hk.png" />
+  </channel>
+  <channel id="NowHK PL 2">
+    <display-name>NowHK PL 2</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSportsPremierLeague2.hk.png" />
+  </channel>
+  <channel id="NowHK PL 3">
+    <display-name>NowHK PL 3</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSportsPremierLeague3.hk.png" />
+  </channel>
+  <channel id="NowHK PL 4">
+    <display-name>NowHK PL 4</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSportsPremierLeague4.hk.png" />
+  </channel>
+  <channel id="NowHK PL 5">
+    <display-name>NowHK PL 5</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSportsPremierLeague5.hk.png" />
+  </channel>
+  <channel id="NowHK PL6 6">
+    <display-name>NowHK PL6 6</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSportsPremierLeague6.hk.png" />
+  </channel>
+  <channel id="NowHK Sports 1">
+    <display-name>NowHK Sports 1</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSports1.hk.png" />
+  </channel>
+  <channel id="NowHK Sports 2">
+    <display-name>NowHK Sports 2</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSports2.hk.png" />
+  </channel>
+  <channel id="NowHK Sports 3">
+    <display-name>NowHK Sports 3</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSports3.hk.png" />
+  </channel>
+  <channel id="NowHK Sports 4">
+    <display-name>NowHK Sports 4</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSports4.hk.png" />
+  </channel>
+  <channel id="NowHK Sports 5">
+    <display-name>NowHK Sports 5</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSports5.hk.png" />
+  </channel>
+  <channel id="NowHK Sports 6">
+    <display-name>NowHK Sports 6</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSports6.hk.png" />
+  </channel>
+  <channel id="NowHK Sports 7">
+    <display-name>NowHK Sports 7</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSports7.hk.png" />
+  </channel>
+  <channel id="NowHK Sports Plus">
+    <display-name>NowHK Sports Plus</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSportsPlus.hk.png" />
+  </channel>
+  <channel id="NowHK Sports Prime">
+    <display-name>NowHK Sports Prime</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSportsPrime.hk.png" />
+  </channel>
+  <channel id="Hub Premier 1">
+    <display-name>Hub Premier 1</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/HubPremier1.sg.png" />
+  </channel>
+  <channel id="Hub Premier 2">
+    <display-name>Hub Premier 2</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/HubPremier2.sg.png" />
+  </channel>
+  <channel id="Hub Premier 3">
+    <display-name>Hub Premier 3</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/HubPremier3.sg.png" />
+  </channel>
+  <channel id="Hub Premier 4">
+    <display-name>Hub Premier 4</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/HubPremier4.sg.png" />
+  </channel>
+  <channel id="Hub Premier 5">
+    <display-name>Hub Premier 5</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/HubPremier5.sg.png" />
+  </channel>
+  <channel id="Hub Premier 6">
+    <display-name>Hub Premier 6</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/HubPremier6.sg.png" />
+  </channel>
+  <channel id="Hub Premier 7">
+    <display-name>Hub Premier 7</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/HubPremier7.sg.png" />
+  </channel>
+  <channel id="Hub Premier 8">
+    <display-name>Hub Premier 8</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/HubPremier8.sg.png" />
+  </channel>
+  <channel id="Hub Premier 9">
+    <display-name>Hub Premier 9</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/HubPremier9.sg.png" />
+  </channel>
+  <channel id="Hub Premier 10">
+    <display-name>Hub Premier 10</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/HubPremier10.sg.png" />
+  </channel>
+  <channel id="Hub Premier 11">
+    <display-name>Hub Premier 11</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/HubPremier11.sg.png" />
+  </channel>
+  <channel id="Premier Sports 1">
+    <display-name>Premier Sports 1</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/UK/PremierSports1.uk.png" />
+  </channel>
+  <channel id="Premier Sports 2">
+    <display-name>Premier Sports 2</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/UK/PremierSports2.uk.png" />
+  </channel>
+  <channel id="ESPN 1 AU">
+    <display-name>ESPN 1 AU</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Australia/ESPN.au.png" />
+  </channel>
+  <channel id="ESPN 2 AU">
+    <display-name>ESPN 2 AU</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Australia/ESPN.au.png" />
+  </channel>
+  <channel id="ESPN 1 Caribbean">
+    <display-name>ESPN 1 Caribbean</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Australia/ESPN.au.png" />
+  </channel>
+  <channel id="SuperSport ESPN 1">
+    <display-name>SuperSport ESPN 1</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Australia/ESPN.au.png" />
+  </channel>
+  <channel id="SuperSport ESPN 2">
+    <display-name>SuperSport ESPN 2</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Australia/ESPN.au.png" />
+  </channel>
+  <channel id="Rush Sports 1">
+    <display-name>Rush Sports 1</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZJtYKZbIrMzbHNOm8eMkGfrma3RzubqdFX&amp;linkpassword=undefined&amp;size=700x417&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Flow Sports">
+    <display-name>Flow Sports</display-name>
+    <icon src="https://cdn.backstage-api.com/?original=backstage-cms-production-uploads%2Fd024d090-cd09-11ea-af59-6fdf202261a6%2Ftheming%2F22341570-16ba-4ec7-9c23-1662cde16ebb%2Ffe623da2-f017-4955-8631-3c861c7f11ed.png" />
+  </channel>
+  <channel id="Astro Grandstand">
+    <display-name>Astro Grandstand</display-name>
+    <icon src="https://ptvs.live:443/images/uO9NC4b5HzlRujAnoUeGVXETcUB9ktYuZL2i-OBdWzT8oSBinBMb_JArwGL0CZyBZerOm1HjmWfm2kzdvGyA_g.png" />
+  </channel>
+  <channel id="Astro Football">
+    <display-name>Astro Football</display-name>
+    <icon src="https://ptvs.live:443/images/uO9NC4b5HzlRujAnoUeGVXETcUB9ktYuZL2i-OBdWzT7xUKhpfZwId4dxk7boQFpDn0M6E3FBIEC2O8_Qq0U4Q.png" />
+  </channel>
+  <channel id="Astro Premier League">
+    <display-name>Astro Premier League</display-name>
+    <icon src="https://ptvs.live:443/images/uO9NC4b5HzlRujAnoUeGVXETcUB9ktYuZL2i-OBdWzQriK00jWlVjHbmPfB67yhbbUgU6bJCbi4WFWK3mftkUw.png" />
+  </channel>
+  <channel id="Astro Premier League 2">
+    <display-name>Astro Premier League 2</display-name>
+    <icon src="https://ptvs.live:443/images/uO9NC4b5HzlRujAnoUeGVXETcUB9ktYuZL2i-OBdWzQriK00jWlVjHbmPfB67yhbiA0duy3IOl4Wc8CqDpztaA.png" />
+  </channel>
+  <channel id="Astro Badminton">
+    <display-name>Astro Badminton</display-name>
+    <icon src="https://ptvs.live:443/images/uO9NC4b5HzlRujAnoUeGVXETcUB9ktYuZL2i-OBdWzQEL4kdjnpcvy2vyarq8uVU30OLICzmAJObp5VktkJP7g.png" />
+  </channel>
+  <channel id="Astro CricBuzz">
+    <display-name>Astro CricBuzz</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZU0xKZ4ji5BkAs5rSuAFxyluOKfJEmnrkX&amp;linkpassword=&amp;size=850x276&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Astro CricBuzz Plus">
+    <display-name>Astro CricBuzz Plus</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZU0xKZ4ji5BkAs5rSuAFxyluOKfJEmnrkX&amp;linkpassword=&amp;size=850x276&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="NowHK Astro CricBuzz">
+    <display-name>NowHK Astro CricBuzz</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZU0xKZ4ji5BkAs5rSuAFxyluOKfJEmnrkX&amp;linkpassword=&amp;size=850x276&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="StarzPlay CricBuzz 1">
+    <display-name>StarzPlay CricBuzz 1</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZU0xKZ4ji5BkAs5rSuAFxyluOKfJEmnrkX&amp;linkpassword=&amp;size=850x276&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="CricLife">
+    <display-name>CricLife</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZFspKZ5rWzjVvIXdkLRY8Jug0cR4WSvpCV&amp;linkpassword=&amp;size=2048x572&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Seven AU">
+    <display-name>Seven AU</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Australia/Seven.au.png" />
+  </channel>
+  <channel id="7 Bravo AU">
+    <display-name>7 Bravo AU</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Australia/7BravoAdelaide.au.png" />
+  </channel>
+  <channel id="7 Flix AU">
+    <display-name>7 Flix AU</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Australia/7FlixAdelaide.au.png" />
+  </channel>
+  <channel id="7 Mate AU">
+    <display-name>7 Mate AU</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Australia/7mate.au.png" />
+  </channel>
+  <channel id="7 Two AU">
+    <display-name>7 Two AU</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Australia/7TWO.au.png" />
+  </channel>
+  <channel id="9 Gem AU">
+    <display-name>9 Gem AU</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Australia/9Gem.au.png" />
+  </channel>
+  <channel id="9 Go! AU">
+    <display-name>9 Go! AU</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Australia/9Go%21Adelaide.au.png" />
+  </channel>
+  <channel id="9 Life AU">
+    <display-name>9 Life AU</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Australia/9LifeAdelaide.au.png" />
+  </channel>
+  <channel id="SuperSport Grandstand">
+    <display-name>SuperSport Grandstand</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/SuperSportGrandstand.za.png" />
+  </channel>
+  <channel id="SuperSport Cricket">
+    <display-name>SuperSport Cricket</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/SuperSportCricket.za.png" />
+  </channel>
+  <channel id="SuperSport Action">
+    <display-name>SuperSport Action</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/SuperSportAction.za.png" />
+  </channel>
+  <channel id="SuperSport Variety 1">
+    <display-name>SuperSport Variety 1</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/SuperSportVariety1.za.png" />
+  </channel>
+  <channel id="SuperSport Variety 2">
+    <display-name>SuperSport Variety 2</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/SuperSportVariety2.za.png" />
+  </channel>
+  <channel id="SuperSport Variety 3">
+    <display-name>SuperSport Variety 3</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/SuperSportVariety3.za.png" />
+  </channel>
+  <channel id="SuperSport Variety 4">
+    <display-name>SuperSport Variety 4</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/SuperSportVariety4.za.png" />
+  </channel>
+  <channel id="SuperSport Rugby">
+    <display-name>SuperSport Rugby</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/SuperSportRugby.za.png" />
+  </channel>
+  <channel id="SuperSport Tennis">
+    <display-name>SuperSport Tennis</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/SuperSportTennis.za.png" />
+  </channel>
+  <channel id="SuperSport Blitz">
+    <display-name>SuperSport Blitz</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/SuperSportBlitz.za.png" />
+  </channel>
+  <channel id="SuperSport Football">
+    <display-name>SuperSport Football</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/SuperSportFootball.za.png" />
+  </channel>
+  <channel id="SuperSport Premier League">
+    <display-name>SuperSport Premier League</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/SuperSportPremierLeague.za.png" />
+  </channel>
+  <channel id="SuperSport Golf">
+    <display-name>SuperSport Golf</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/SuperSportGolf.za.png" />
+  </channel>
+  <channel id="SuperSport La Liga">
+    <display-name>SuperSport La Liga</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/SuperSportLaLiga.za.png" />
+  </channel>
+  <channel id="SuperSport Motorsport">
+    <display-name>SuperSport Motorsport</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/SuperSportMotorsport.za.png" />
+  </channel>
+  <channel id="SuperSport PSL">
+    <display-name>SuperSport PSL</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/SuperSportPSL.za.png" />
+  </channel>
+  <channel id="SuperSport WWE Network">
+    <display-name>SuperSport WWE Network</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/WWE.za.png" />
+  </channel>
+  <channel id="SS OTT 1">
+    <display-name>SS OTT 1</display-name>
+    <icon src="https://supersport-cms-prod.azureedge.net/media/m1tnc4h4/supersport-ott-1.png" />
+  </channel>
+  <channel id="SS OTT 2">
+    <display-name>SS OTT 2</display-name>
+    <icon src="https://supersport-cms-prod.azureedge.net/media/ofwjhfg4/supersport-ott-2.png" />
+  </channel>
+  <channel id="SS OTT 3">
+    <display-name>SS OTT 3</display-name>
+    <icon src="https://supersport-cms-prod.azureedge.net/media/j4zgc2cs/supersport-ott-3.png" />
+  </channel>
+  <channel id="SS OTT 4">
+    <display-name>SS OTT 4</display-name>
+    <icon src="https://supersport-cms-prod.azureedge.net/media/scofujew/supersport-ott-4.png" />
+  </channel>
+  <channel id="Tapmad Stream 1">
+    <display-name>Tapmad Stream 1</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZQ0TAZpIKJG3pC7WyuQ54XurLsKf9RJvfX&amp;linkpassword=&amp;size=2460x700&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Tamasha Stream 1">
+    <display-name>Tamasha Stream 1</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZe0TAZ4VUePXYN8rSafbQdahHlB5pkov5V&amp;linkpassword=&amp;size=1828x1828&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Myco Sports 1">
+    <display-name>Myco Sports 1</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZq0TAZlnvq0vTtvdJk2Jn03WJw5LJTn86V&amp;linkpassword=&amp;size=2460x1016&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="Kayo Fox Cricket 4K UHD">
+    <display-name>Kayo Fox Cricket 4K UHD</display-name>
+    <icon src="https://iptvboss.xyz/logos/Australia/KayoSports4K.au.png" />
+  </channel>
+  <channel id="Sky Sport NZ 4K UHD">
+    <display-name>Sky Sport NZ 4K UHD</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZTOKcZoeUfXSJDwILlSCh2NSjiHp45MjpV&amp;linkpassword=&amp;size=1072x823&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="TNT Sports Ultimate • 4K UHD">
+    <display-name>TNT Sports Ultimate • 4K UHD</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/UK/TNTSportsUltimateUHD.uk.png" />
+  </channel>
+  <channel id="Sky Sports Main Event • 4K UHD">
+    <display-name>Sky Sports Main Event • 4K UHD</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/UK/SkySportsMainEventUHD.uk.png" />
+  </channel>
+  <channel id="Sky Sports 1 • 4K UHD">
+    <display-name>Sky Sports 1 • 4K UHD</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/UK/SkySportsUHD1.png" />
+  </channel>
+  <channel id="Sky Sports 2 • 4K UHD">
+    <display-name>Sky Sports 2 • 4K UHD</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/UK/SkySportsUHD2.png" />
+  </channel>
+  <channel id="Sky Sports F1 • 4K UHD">
+    <display-name>Sky Sports F1 • 4K UHD</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/UK/SkySportsF1UHD.uk.png" />
+  </channel>
+  <channel id="beIN Sports UHD 4K">
+    <display-name>beIN Sports UHD 4K</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/beinsports/old/stacked/bein-4k-int.png" />
+  </channel>
+  <channel id="Now HK Sports 1 4K UHD">
+    <display-name>Now HK Sports 1 4K UHD</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSports4K.hk.png" />
+  </channel>
+  <channel id="Now HK Sports 2 4K UHD">
+    <display-name>Now HK Sports 2 4K UHD</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSports4K2.hk.png" />
+  </channel>
+  <channel id="Now HK Sports 3 4K UHD">
+    <display-name>Now HK Sports 3 4K UHD</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/International_Sports/NowSports4K3.hk.png" />
+  </channel>
+  <channel id="Astro Sports 4K UHD">
+    <display-name>Astro Sports 4K UHD</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/Malaysia/AstroSuperSportUHD.my.png" />
+  </channel>
+  <channel id="Star 4K">
+    <display-name>Star 4K</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZPLSaZMIdSKdjlYOjBtr1JmIoyej2Ctnqk&amp;linkpassword=&amp;size=528x396&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="TNT Events 5">
+    <display-name>TNT Events 5</display-name>
+    <icon src="https://bananamuncher.com:443/images/bZ1R7TY56FRPJQrVdyAVu3zC5Ey_p-ctjEMBjDa5D3G41CBF_8VBuk9ktAI-tEbKROCjg2ZBucT0vAs1CoXyxRGcVjCHSy83gO_VCFHlsfPIj4b3al1W4CZ95Pok4KzuyhKN_0PoyO4sFCR_wa5j1w.png" />
+  </channel>
+  <channel id="TNT Events 6">
+    <display-name>TNT Events 6</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/UK/TNTSports6.uk.png" />
+  </channel>
+  <channel id="TNT Events 7">
+    <display-name>TNT Events 7</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/UK/TNTSports7.uk.png" />
+  </channel>
+  <channel id="TNT Events 8">
+    <display-name>TNT Events 8</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/UK/TNTSports8.uk.png" />
+  </channel>
+  <channel id="TNT Events 9">
+    <display-name>TNT Events 9</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/UK/TNTSports9.uk.png" />
+  </channel>
+  <channel id="TNT Events 10">
+    <display-name>TNT Events 10</display-name>
+    <icon src="https://cdn.iptvboss.pro/logos/UK/TNTSports10.uk.png" />
+  </channel>
+  <channel id="See TV PK">
+    <display-name>See TV PK</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/9/99/SEE_TV_LOGO.png?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original" />
+  </channel>
+  <channel id="KTN">
+    <display-name>KTN</display-name>
+    <icon src="https://eapi.pcloud.com/getpubthumb?code=XZ2YStZhUPouVF39yLFIUHepdVh5JW0WpGV&amp;linkpassword=&amp;size=400x212&amp;crop=0&amp;type=auto" />
+  </channel>
+  <channel id="92 Entertainment">
+    <display-name>92 Entertainment</display-name>
+    <icon src="https://www.lyngsat.com/logo/tv/num/92-entertainment-pk.png" />
+  </channel>
+  <channel id="Dunya Entertainment">
+    <display-name>Dunya Entertainment</display-name>
+    <icon src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGE8mkwgRr9XuK2435UJkGd-PDNXpPXppE7dn4qZfB0k55MTXhL7U2t5c&amp;s=10" />
+  </channel>
+  <channel id="Express 24/7">
+    <display-name>Express 24/7</display-name>
+    <icon src="https://static.wikia.nocookie.net/logopedia/images/a/a1/Express_24x7_Old.png/revision/latest?cb=20111002144042" />
+  </channel>
+  <channel id="Sun News">
+    <display-name>Sun News</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/en/b/b3/Sun_news_network.png?utm_source=en.wikipedia.org&amp;utm_campaign=index&amp;utm_content=original" />
+  </channel>
+  <channel id="Global 1">
+    <display-name>Global 1</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/b/bd/Global_logo_2019.png?utm_source=en.wikipedia.org&amp;utm_campaign=index&amp;utm_content=original" />
+  </channel>
+  <channel id="A1 tv">
+    <display-name>A1 tv</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/9/98/A1_red_logo.png?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original" />
+  </channel>
+  <channel id="Hum World">
+    <display-name>Hum World</display-name>
+    <icon src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR84sPl7EAMNoQZvhaL1gEUMZk5lZFCD_er1g&amp;s" />
+  </channel>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="beIN Sports 2">
+    <title lang="en">beIN Sports 2</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="NowHK beIN 5">
+    <title lang="en">NowHK beIN 5</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="NowHK beIN 6">
+    <title lang="en">NowHK beIN 6</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="NowHK beIN 1">
+    <title lang="en">NowHK beIN 1</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Hub Premier 1">
+    <title lang="en">Hub Premier 1</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Cricket Gold">
+    <title lang="en">Cricket Gold</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Unite8 Sports 2">
+    <title lang="en">Unite8 Sports 2</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Dunya News">
+    <title lang="en">Dunya News</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="GTV">
+    <title lang="en">GTV</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Hub Sports 1">
+    <title lang="en">Hub Sports 1</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="beIN Sports 5">
+    <title lang="en">beIN Sports 5</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="NowHK Golf 3">
+    <title lang="en">NowHK Golf 3</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="NowHK PL 1">
+    <title lang="en">NowHK PL 1</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Time News">
+    <title lang="en">Time News</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Tom and Jerry">
+    <title lang="en">Tom and Jerry</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Premier Sports 2">
+    <title lang="en">Premier Sports 2</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="ESPN 2 AU">
+    <title lang="en">ESPN 2 AU</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="StarzPlay CricBuzz 1">
+    <title lang="en">StarzPlay CricBuzz 1</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="NowHK beIN 4">
+    <title lang="en">NowHK beIN 4</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Sky Sports Football">
+    <title lang="en">Sky Sports Football</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Hub Sports 2">
+    <title lang="en">Hub Sports 2</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="T Sports">
+    <title lang="en">T Sports</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="7 Flix AU">
+    <title lang="en">7 Flix AU</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="SS OTT 1">
+    <title lang="en">SS OTT 1</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Chaupaal News">
+    <title lang="en">Chaupaal News</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Planet Fun Kids PK">
+    <title lang="en">Planet Fun Kids PK</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Cartoon Network Urdu">
+    <title lang="en">Cartoon Network Urdu</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Geo Kahani">
+    <title lang="en">Geo Kahani</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Capital News">
+    <title lang="en">Capital News</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="NowHK Sports 2">
+    <title lang="en">NowHK Sports 2</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="NowHK Sports Prime">
+    <title lang="en">NowHK Sports Prime</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="SuperSport Blitz">
+    <title lang="en">SuperSport Blitz</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Sky Sports F1 • 4K UHD">
+    <title lang="en">Sky Sports F1 • 4K UHD</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Aur News">
+    <title lang="en">Aur News</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Motu Patlu">
+    <title lang="en">Motu Patlu</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="AAJ News">
+    <title lang="en">AAJ News</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Kids Zone">
+    <title lang="en">Kids Zone</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Fox Sports 503">
+    <title lang="en">Fox Sports 503</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Sky Sports+">
+    <title lang="en">Sky Sports+</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Sky Sport 1 NZ">
+    <title lang="en">Sky Sport 1 NZ</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Sky Sport Select NZ">
+    <title lang="en">Sky Sport Select NZ</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Aaj Entertainment">
+    <title lang="en">Aaj Entertainment</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="NowHK PL TV">
+    <title lang="en">NowHK PL TV</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="NowHK Sports 1">
+    <title lang="en">NowHK Sports 1</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="TNT Events 7">
+    <title lang="en">TNT Events 7</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Hub Premier 6">
+    <title lang="en">Hub Premier 6</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="NEO News">
+    <title lang="en">NEO News</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Hub Premier 4">
+    <title lang="en">Hub Premier 4</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="SuperSport Tennis">
+    <title lang="en">SuperSport Tennis</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="ESPN 1 Caribbean">
+    <title lang="en">ESPN 1 Caribbean</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Star Sports 2 English">
+    <title lang="en">Star Sports 2 English</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="NowHK PL6 6">
+    <title lang="en">NowHK PL6 6</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="92 Entertainment">
+    <title lang="en">92 Entertainment</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Hub Premier 7">
+    <title lang="en">Hub Premier 7</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="TV One">
+    <title lang="en">TV One</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Looney Tunes">
+    <title lang="en">Looney Tunes</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="SuperSport Premier League">
+    <title lang="en">SuperSport Premier League</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="beIN Sports 1">
+    <title lang="en">beIN Sports 1</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="9 Gem AU">
+    <title lang="en">9 Gem AU</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Star Sports 2 Hindi">
+    <title lang="en">Star Sports 2 Hindi</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Astro Premier League 2">
+    <title lang="en">Astro Premier League 2</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="92 News">
+    <title lang="en">92 News</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="beIN Sports 2 English">
+    <title lang="en">beIN Sports 2 English</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Premier Sports 1">
+    <title lang="en">Premier Sports 1</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Papare Sports">
+    <title lang="en">Papare Sports</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="NowHK PL 5">
+    <title lang="en">NowHK PL 5</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Sky Sport NZ 4K UHD">
+    <title lang="en">Sky Sport NZ 4K UHD</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Sony Sports 5">
+    <title lang="en">Sony Sports 5</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Star Sports 3">
+    <title lang="en">Star Sports 3</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Sky Sport 5 NZ">
+    <title lang="en">Sky Sport 5 NZ</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Global 1">
+    <title lang="en">Global 1</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Myco Sports 1">
+    <title lang="en">Myco Sports 1</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Sony Sports 4">
+    <title lang="en">Sony Sports 4</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="beIN Sports AFC">
+    <title lang="en">beIN Sports AFC</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Disney Hindi">
+    <title lang="en">Disney Hindi</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Sky Sports News">
+    <title lang="en">Sky Sports News</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="NowHK Sports Plus">
+    <title lang="en">NowHK Sports Plus</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Wow Kidz">
+    <title lang="en">Wow Kidz</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Astro Sports 4K UHD">
+    <title lang="en">Astro Sports 4K UHD</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Sky Sport 6 NZ">
+    <title lang="en">Sky Sport 6 NZ</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="HUM Sitaray">
+    <title lang="en">HUM Sitaray</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="SS OTT 3">
+    <title lang="en">SS OTT 3</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Animal Planet">
+    <title lang="en">Animal Planet</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Star Sports 1 English">
+    <title lang="en">Star Sports 1 English</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Apna TV">
+    <title lang="en">Apna TV</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="PTV Home">
+    <title lang="en">PTV Home</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="AAN TV">
+    <title lang="en">AAN TV</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="NowHK PL 2">
+    <title lang="en">NowHK PL 2</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Sony Sports 2">
+    <title lang="en">Sony Sports 2</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="NowHK Sports 5">
+    <title lang="en">NowHK Sports 5</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="TNT Sports Ultimate • 4K UHD">
+    <title lang="en">TNT Sports Ultimate • 4K UHD</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Lahore Rung">
+    <title lang="en">Lahore Rung</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Hub Premier 10">
+    <title lang="en">Hub Premier 10</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="TNT Events 10">
+    <title lang="en">TNT Events 10</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="PTV Global">
+    <title lang="en">PTV Global</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="TNT Sports 4">
+    <title lang="en">TNT Sports 4</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Eurosport">
+    <title lang="en">Eurosport</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Sky Sports F1">
+    <title lang="en">Sky Sports F1</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Lahore News">
+    <title lang="en">Lahore News</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="TNT Events 6">
+    <title lang="en">TNT Events 6</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Hub Premier 3">
+    <title lang="en">Hub Premier 3</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="PTV Sports">
+    <title lang="en">PTV Sports</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Willow Cricket 2">
+    <title lang="en">Willow Cricket 2</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="M World">
+    <title lang="en">M World</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Aik News PK">
+    <title lang="en">Aik News PK</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Flow Sports">
+    <title lang="en">Flow Sports</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="beIN Sports 2 French">
+    <title lang="en">beIN Sports 2 French</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Sky Sports Tennis">
+    <title lang="en">Sky Sports Tennis</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="beIN Sports 1 English">
+    <title lang="en">beIN Sports 1 English</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="SuperSport PSL">
+    <title lang="en">SuperSport PSL</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Now HK Sports 3 4K UHD">
+    <title lang="en">Now HK Sports 3 4K UHD</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="24 News">
+    <title lang="en">24 News</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Sky Sports Premier League">
+    <title lang="en">Sky Sports Premier League</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Sky Sports Main Event • 4K UHD">
+    <title lang="en">Sky Sports Main Event • 4K UHD</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="SS OTT 4">
+    <title lang="en">SS OTT 4</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="HUM News">
+    <title lang="en">HUM News</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="AUR Life">
+    <title lang="en">AUR Life</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="beIN Sports 6">
+    <title lang="en">beIN Sports 6</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="SuperSport Variety 3">
+    <title lang="en">SuperSport Variety 3</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="CricLife">
+    <title lang="en">CricLife</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Sky Sport 4 NZ">
+    <title lang="en">Sky Sport 4 NZ</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Hub Sports 5">
+    <title lang="en">Hub Sports 5</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Mr Bean">
+    <title lang="en">Mr Bean</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Now HK Sports 1 4K UHD">
+    <title lang="en">Now HK Sports 1 4K UHD</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Dunya Entertainment">
+    <title lang="en">Dunya Entertainment</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="A Plus">
+    <title lang="en">A Plus</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="NowHK beIN 3">
+    <title lang="en">NowHK beIN 3</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="SuperSport Football">
+    <title lang="en">SuperSport Football</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Sony Yay Kids">
+    <title lang="en">Sony Yay Kids</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Sky Sports Action">
+    <title lang="en">Sky Sports Action</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="SuperSport ESPN 1">
+    <title lang="en">SuperSport ESPN 1</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="ARY World">
+    <title lang="en">ARY World</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Sony Sports 3">
+    <title lang="en">Sony Sports 3</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="beIN Sports News">
+    <title lang="en">beIN Sports News</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="LTN Family PK">
+    <title lang="en">LTN Family PK</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="TNT Events 9">
+    <title lang="en">TNT Events 9</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Express 24/7">
+    <title lang="en">Express 24/7</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="SAB TV">
+    <title lang="en">SAB TV</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="ARY Zindagi">
+    <title lang="en">ARY Zindagi</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Hub Premier 8">
+    <title lang="en">Hub Premier 8</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Sky Sport 9 NZ">
+    <title lang="en">Sky Sport 9 NZ</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="9 Life AU">
+    <title lang="en">9 Life AU</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Sky Sports Racing">
+    <title lang="en">Sky Sports Racing</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Sonic">
+    <title lang="en">Sonic</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Fox Sports News">
+    <title lang="en">Fox Sports News</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="SuperSport Variety 1">
+    <title lang="en">SuperSport Variety 1</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="NowHK Sports 4">
+    <title lang="en">NowHK Sports 4</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="SuperSport Action">
+    <title lang="en">SuperSport Action</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="GNN">
+    <title lang="en">GNN</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Ten Sports">
+    <title lang="en">Ten Sports</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Tapmad Stream 1">
+    <title lang="en">Tapmad Stream 1</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="TNT Sports 3">
+    <title lang="en">TNT Sports 3</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="HUM Masala">
+    <title lang="en">HUM Masala</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="NowHK PL 3">
+    <title lang="en">NowHK PL 3</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="ESPN 1 AU">
+    <title lang="en">ESPN 1 AU</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Sky Sports Golf">
+    <title lang="en">Sky Sports Golf</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="SuperSport ESPN 2">
+    <title lang="en">SuperSport ESPN 2</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Sky Sports Main Event">
+    <title lang="en">Sky Sports Main Event</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="M News">
+    <title lang="en">M News</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Geo Super">
+    <title lang="en">Geo Super</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Willow Sports">
+    <title lang="en">Willow Sports</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="PTV National">
+    <title lang="en">PTV National</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="NowHK Sports 7">
+    <title lang="en">NowHK Sports 7</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Hub Premier 5">
+    <title lang="en">Hub Premier 5</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="NowHK beIN 2">
+    <title lang="en">NowHK beIN 2</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Sky Sports 2 • 4K UHD">
+    <title lang="en">Sky Sports 2 • 4K UHD</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="NowHK Astro CricBuzz">
+    <title lang="en">NowHK Astro CricBuzz</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="SuperSport Golf">
+    <title lang="en">SuperSport Golf</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Geo News">
+    <title lang="en">Geo News</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="TNT Events 5">
+    <title lang="en">TNT Events 5</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Suno News">
+    <title lang="en">Suno News</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="A Sports">
+    <title lang="en">A Sports</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Discovery Kids">
+    <title lang="en">Discovery Kids</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Fox Sports 506">
+    <title lang="en">Fox Sports 506</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Sky Sport 7 NZ">
+    <title lang="en">Sky Sport 7 NZ</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Disney Jnr Hindi">
+    <title lang="en">Disney Jnr Hindi</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="SS OTT 2">
+    <title lang="en">SS OTT 2</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Sony Sports 1">
+    <title lang="en">Sony Sports 1</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="M Entertainment">
+    <title lang="en">M Entertainment</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="9 Go! AU">
+    <title lang="en">9 Go! AU</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Star Sports 1 Hindi">
+    <title lang="en">Star Sports 1 Hindi</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="SuperSport Cricket">
+    <title lang="en">SuperSport Cricket</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Astro Badminton">
+    <title lang="en">Astro Badminton</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="SuperSport Motorsport">
+    <title lang="en">SuperSport Motorsport</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Fox Sports 505">
+    <title lang="en">Fox Sports 505</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="7 Two AU">
+    <title lang="en">7 Two AU</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="beIN Sports 4">
+    <title lang="en">beIN Sports 4</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="A1 tv">
+    <title lang="en">A1 tv</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Hub Sports 3">
+    <title lang="en">Hub Sports 3</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="PTV World">
+    <title lang="en">PTV World</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="TNT Events 8">
+    <title lang="en">TNT Events 8</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="DW News">
+    <title lang="en">DW News</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="SuperSport La Liga">
+    <title lang="en">SuperSport La Liga</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="TNT Sports 2">
+    <title lang="en">TNT Sports 2</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Fox Sports 501">
+    <title lang="en">Fox Sports 501</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="beIN Sports 7">
+    <title lang="en">beIN Sports 7</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Tamasha Stream 1">
+    <title lang="en">Tamasha Stream 1</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="IN Plus">
+    <title lang="en">IN Plus</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="MUN TV">
+    <title lang="en">MUN TV</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="TV Today">
+    <title lang="en">TV Today</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Sky Sport 8 NZ">
+    <title lang="en">Sky Sport 8 NZ</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Hub Sports 4">
+    <title lang="en">Hub Sports 4</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="NowHK Sports 6">
+    <title lang="en">NowHK Sports 6</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Hub Premier 9">
+    <title lang="en">Hub Premier 9</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Seven AU">
+    <title lang="en">Seven AU</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="NowHK Sports 3">
+    <title lang="en">NowHK Sports 3</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Hub Premier 2">
+    <title lang="en">Hub Premier 2</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="SuperSport Variety 2">
+    <title lang="en">SuperSport Variety 2</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="TRT World">
+    <title lang="en">TRT World</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Star Sports 1 Select">
+    <title lang="en">Star Sports 1 Select</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Minimax">
+    <title lang="en">Minimax</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="ARY Digital">
+    <title lang="en">ARY Digital</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Nat Geo">
+    <title lang="en">Nat Geo</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="ARY Family">
+    <title lang="en">ARY Family</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="M Sports">
+    <title lang="en">M Sports</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Fox Sports 507">
+    <title lang="en">Fox Sports 507</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="BOL News">
+    <title lang="en">BOL News</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Green Entertainment">
+    <title lang="en">Green Entertainment</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Such News">
+    <title lang="en">Such News</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Star Sports 2 Select">
+    <title lang="en">Star Sports 2 Select</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Sony BBC Earth">
+    <title lang="en">Sony BBC Earth</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Fox Sports 502">
+    <title lang="en">Fox Sports 502</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Sun News">
+    <title lang="en">Sun News</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="News One">
+    <title lang="en">News One</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="ATV">
+    <title lang="en">ATV</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="NowHK PL 4">
+    <title lang="en">NowHK PL 4</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Sky Sports Cricket">
+    <title lang="en">Sky Sports Cricket</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="beIN Sports UHD 4K">
+    <title lang="en">beIN Sports UHD 4K</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Nick Hindi">
+    <title lang="en">Nick Hindi</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Astro CricBuzz">
+    <title lang="en">Astro CricBuzz</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="SuperSport WWE Network">
+    <title lang="en">SuperSport WWE Network</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="SuperSport Grandstand">
+    <title lang="en">SuperSport Grandstand</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="beIN Sports 3">
+    <title lang="en">beIN Sports 3</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Hum World">
+    <title lang="en">Hum World</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Astro Grandstand">
+    <title lang="en">Astro Grandstand</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Sky Sports Mix">
+    <title lang="en">Sky Sports Mix</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="beIN Sports Global">
+    <title lang="en">beIN Sports Global</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Astro CricBuzz Plus">
+    <title lang="en">Astro CricBuzz Plus</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Ten Cricket SL">
+    <title lang="en">Ten Cricket SL</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="C42">
+    <title lang="en">C42</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Unite8 Sports 1">
+    <title lang="en">Unite8 Sports 1</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="SuperSport Rugby">
+    <title lang="en">SuperSport Rugby</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="AbbTak News">
+    <title lang="en">AbbTak News</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Public News">
+    <title lang="en">Public News</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Express News">
+    <title lang="en">Express News</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Discovery">
+    <title lang="en">Discovery</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Hungama">
+    <title lang="en">Hungama</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Now HK Sports 2 4K UHD">
+    <title lang="en">Now HK Sports 2 4K UHD</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Pogo">
+    <title lang="en">Pogo</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Dawn News">
+    <title lang="en">Dawn News</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Sky Sports 1 • 4K UHD">
+    <title lang="en">Sky Sports 1 • 4K UHD</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="beIN Sports 9">
+    <title lang="en">beIN Sports 9</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Star 4K">
+    <title lang="en">Star 4K</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="NowHK Golf 2">
+    <title lang="en">NowHK Golf 2</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Fox Sports 504">
+    <title lang="en">Fox Sports 504</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="KTN">
+    <title lang="en">KTN</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="HUM TV">
+    <title lang="en">HUM TV</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="SuperSport Variety 4">
+    <title lang="en">SuperSport Variety 4</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="AL Jazeera">
+    <title lang="en">AL Jazeera</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="TNT Sports 1">
+    <title lang="en">TNT Sports 1</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Hub Premier 11">
+    <title lang="en">Hub Premier 11</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Kayo Fox Cricket 4K UHD">
+    <title lang="en">Kayo Fox Cricket 4K UHD</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Saama News">
+    <title lang="en">Saama News</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Geo Tez">
+    <title lang="en">Geo Tez</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="beIN Sports 8">
+    <title lang="en">beIN Sports 8</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Sky Sport 2 NZ">
+    <title lang="en">Sky Sport 2 NZ</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Geo Entertainment">
+    <title lang="en">Geo Entertainment</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Express Ent">
+    <title lang="en">Express Ent</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Rush Sports 1">
+    <title lang="en">Rush Sports 1</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Astro Football">
+    <title lang="en">Astro Football</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Baby TV PK">
+    <title lang="en">Baby TV PK</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Astro Premier League">
+    <title lang="en">Astro Premier League</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="7 Mate AU">
+    <title lang="en">7 Mate AU</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="beIN Sports 1 French">
+    <title lang="en">beIN Sports 1 French</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Discover Pakistan">
+    <title lang="en">Discover Pakistan</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Sky Sport 3 NZ">
+    <title lang="en">Sky Sport 3 NZ</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="AsiaOne News">
+    <title lang="en">AsiaOne News</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="7 Bravo AU">
+    <title lang="en">7 Bravo AU</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="PTV News">
+    <title lang="en">PTV News</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="ARY News">
+    <title lang="en">ARY News</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Fast Sports">
+    <title lang="en">Fast Sports</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="See TV PK">
+    <title lang="en">See TV PK</title>
+  </programme>
+  <programme start="20261207210000 +0500" stop="20261214210000 +0500" channel="Willow Cricket">
+    <title lang="en">Willow Cricket</title>
+  </programme>
+</tv>
