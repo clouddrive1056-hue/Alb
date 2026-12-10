@@ -1352,10 +1352,27 @@
     <category lang="en">Sports</category>
     <category lang="en">England U19 Tour Of Pakistan 2026</category>
   </programme>
-  <programme start="20261209160000 +0500" stop="20261211093000 +0500" channel="PTVSports.pk">
+  <programme start="20261209160000 +0500" stop="20261210072000 +0500" channel="PTVSports.pk">
     <title lang="en">Regular programming on PTV Sports</title>
     <desc lang="en">Home of Pakistan Sports</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261210072000 +0500" stop="20261210142000 +0500" channel="PTVSports.pk">
+    <title lang="en">Australia v New Zealand - 1st Test Day 2 - Ten Sports Feed - Cricket</title>
+    <desc lang="en">New Zealand Tour Of Australia 2026: Perth Stadium, Perth</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">New Zealand Tour Of Australia 2026</category>
+  </programme>
+  <programme start="20261210142000 +0500" stop="20261211072000 +0500" channel="PTVSports.pk">
+    <title lang="en">Regular programming on PTV Sports</title>
+    <desc lang="en">Home of Pakistan Sports</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261211072000 +0500" stop="20261211093000 +0500" channel="PTVSports.pk">
+    <title lang="en">Australia v New Zealand - 1st Test Day 3 - Ten Sports Feed - Cricket</title>
+    <desc lang="en">New Zealand Tour Of Australia 2026: Perth Stadium, Perth</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">New Zealand Tour Of Australia 2026</category>
   </programme>
   <programme start="20261211093000 +0500" stop="20261211130000 +0500" channel="PTVSports.pk">
     <title lang="en">WU19 Asia Cup: Pakistan U19 Women v Thailand U19 Women - Group A Match 1 - Cricket</title>
@@ -1374,10 +1391,16 @@
     <category lang="en">Sports</category>
     <category lang="en">ACC Women's Under-19 T20 Asia Cup 2026</category>
   </programme>
-  <programme start="20261211173000 +0500" stop="20261212093000 +0500" channel="PTVSports.pk">
+  <programme start="20261211173000 +0500" stop="20261212072000 +0500" channel="PTVSports.pk">
     <title lang="en">Regular programming on PTV Sports</title>
     <desc lang="en">Home of Pakistan Sports</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212072000 +0500" stop="20261212093000 +0500" channel="PTVSports.pk">
+    <title lang="en">Australia v New Zealand - 1st Test Day 4 - Ten Sports Feed - Cricket</title>
+    <desc lang="en">New Zealand Tour Of Australia 2026: Perth Stadium, Perth</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">New Zealand Tour Of Australia 2026</category>
   </programme>
   <programme start="20261212093000 +0500" stop="20261212130000 +0500" channel="PTVSports.pk">
     <title lang="en">WU19 Asia Cup: UAE U19 Women v Nepal U19 Women - Group B Match 3 - Cricket</title>
@@ -1396,10 +1419,16 @@
     <category lang="en">Sports</category>
     <category lang="en">Big Bash League Season 16 - 2026</category>
   </programme>
-  <programme start="20261212172000 +0500" stop="20261213090000 +0500" channel="PTVSports.pk">
+  <programme start="20261212172000 +0500" stop="20261213072000 +0500" channel="PTVSports.pk">
     <title lang="en">Regular programming on PTV Sports</title>
     <desc lang="en">Home of Pakistan Sports</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213072000 +0500" stop="20261213090000 +0500" channel="PTVSports.pk">
+    <title lang="en">Australia v New Zealand - 1st Test Day 5 - Ten Sports Feed - Cricket</title>
+    <desc lang="en">New Zealand Tour Of Australia 2026: Perth Stadium, Perth</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">New Zealand Tour Of Australia 2026</category>
   </programme>
   <programme start="20261213090000 +0500" stop="20261213140000 +0500" channel="PTVSports.pk">
     <title lang="en">Pakistan U19 v England U19 - Youth Test Day 1 - Cricket</title>
@@ -1464,7 +1493,18 @@
     <category lang="en">Sports</category>
     <category lang="en">ACC Women's Under-19 T20 Asia Cup 2026</category>
   </programme>
-  <programme start="20261216173000 +0500" stop="20261217131500 +0500" channel="PTVSports.pk">
+  <programme start="20261216173000 +0500" stop="20261217053000 +0500" channel="PTVSports.pk">
+    <title lang="en">Regular programming on PTV Sports</title>
+    <desc lang="en">Home of Pakistan Sports</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261217053000 +0500" stop="20261217123000 +0500" channel="PTVSports.pk">
+    <title lang="en">Australia v New Zealand - 2nd Test Day 1 - Ten Sports Feed - Cricket</title>
+    <desc lang="en">New Zealand Tour Of Australia 2026: Adelaide Oval, Adelaide</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">New Zealand Tour Of Australia 2026</category>
+  </programme>
+  <programme start="20261217123000 +0500" stop="20261217131500 +0500" channel="PTVSports.pk">
     <title lang="en">Regular programming on PTV Sports</title>
     <desc lang="en">Home of Pakistan Sports</desc>
     <category lang="en">Sports</category>
@@ -1475,10 +1515,16 @@
     <category lang="en">Sports</category>
     <category lang="en">Big Bash League Season 16 - 2026</category>
   </programme>
-  <programme start="20261217162500 +0500" stop="20261218093000 +0500" channel="PTVSports.pk">
+  <programme start="20261217162500 +0500" stop="20261218053000 +0500" channel="PTVSports.pk">
     <title lang="en">Regular programming on PTV Sports</title>
     <desc lang="en">Home of Pakistan Sports</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261218053000 +0500" stop="20261218093000 +0500" channel="PTVSports.pk">
+    <title lang="en">Australia v New Zealand - 2nd Test Day 2 - Ten Sports Feed - Cricket</title>
+    <desc lang="en">New Zealand Tour Of Australia 2026: Adelaide Oval, Adelaide</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">New Zealand Tour Of Australia 2026</category>
   </programme>
   <programme start="20261218093000 +0500" stop="20261218130000 +0500" channel="PTVSports.pk">
     <title lang="en">WU19 Asia Cup: Semi Final 1 - Cricket</title>
@@ -1486,24 +1532,29 @@
     <category lang="en">Sports</category>
     <category lang="en">ACC Women's Under-19 T20 Asia Cup 2026</category>
   </programme>
-  <programme start="20261218130000 +0500" stop="20261218131500 +0500" channel="PTVSports.pk">
+  <programme start="20261218130000 +0500" stop="20261218140000 +0500" channel="PTVSports.pk">
     <title lang="en">Regular programming on PTV Sports</title>
     <desc lang="en">Home of Pakistan Sports</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261218131500 +0500" stop="20261218162500 +0500" channel="PTVSports.pk">
-    <title lang="en">BBL 16: Melbourne Stars v Adelaide Strikers - Match 5 - Cricket</title>
-    <desc lang="en">Big Bash League Season 16 - 2026: Melbourne Cricket Ground, Melbourne</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Big Bash League Season 16 - 2026</category>
-  </programme>
-  <programme start="20261218162500 +0500" stop="20261218173000 +0500" channel="PTVSports.pk">
+  <programme start="20261218140000 +0500" stop="20261218173000 +0500" channel="PTVSports.pk">
     <title lang="en">WU19 Asia Cup: Semi Final 2 - Cricket</title>
     <desc lang="en">ACC Women's Under-19 T20 Asia Cup 2026: ICC Academy Ground No 2, Dubai</desc>
     <category lang="en">Sports</category>
     <category lang="en">ACC Women's Under-19 T20 Asia Cup 2026</category>
   </programme>
-  <programme start="20261218173000 +0500" stop="20261219131500 +0500" channel="PTVSports.pk">
+  <programme start="20261218173000 +0500" stop="20261219053000 +0500" channel="PTVSports.pk">
+    <title lang="en">Regular programming on PTV Sports</title>
+    <desc lang="en">Home of Pakistan Sports</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219053000 +0500" stop="20261219123000 +0500" channel="PTVSports.pk">
+    <title lang="en">Australia v New Zealand - 2nd Test Day 3 - Ten Sports Feed - Cricket</title>
+    <desc lang="en">New Zealand Tour Of Australia 2026: Adelaide Oval, Adelaide</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">New Zealand Tour Of Australia 2026</category>
+  </programme>
+  <programme start="20261219123000 +0500" stop="20261219131500 +0500" channel="PTVSports.pk">
     <title lang="en">Regular programming on PTV Sports</title>
     <desc lang="en">Home of Pakistan Sports</desc>
     <category lang="en">Sports</category>
@@ -1514,24 +1565,40 @@
     <category lang="en">Sports</category>
     <category lang="en">Big Bash League Season 16 - 2026</category>
   </programme>
-  <programme start="20261219162500 +0500" stop="20261220131500 +0500" channel="PTVSports.pk">
+  <programme start="20261219162500 +0500" stop="20261220053000 +0500" channel="PTVSports.pk">
     <title lang="en">Regular programming on PTV Sports</title>
     <desc lang="en">Home of Pakistan Sports</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261220131500 +0500" stop="20261220162500 +0500" channel="PTVSports.pk">
-    <title lang="en">BBL 16: Perth Scorchers v Hobart Hurricanes - Match 7 - Cricket</title>
-    <desc lang="en">Big Bash League Season 16 - 2026: Perth Stadium, Perth</desc>
+  <programme start="20261220053000 +0500" stop="20261220123000 +0500" channel="PTVSports.pk">
+    <title lang="en">Australia v New Zealand - 2nd Test Day 4 - Ten Sports Feed - Cricket</title>
+    <desc lang="en">New Zealand Tour Of Australia 2026: Adelaide Oval, Adelaide</desc>
     <category lang="en">Sports</category>
-    <category lang="en">Big Bash League Season 16 - 2026</category>
+    <category lang="en">New Zealand Tour Of Australia 2026</category>
   </programme>
-  <programme start="20261220162500 +0500" stop="20261220173000 +0500" channel="PTVSports.pk">
+  <programme start="20261220123000 +0500" stop="20261220140000 +0500" channel="PTVSports.pk">
+    <title lang="en">Regular programming on PTV Sports</title>
+    <desc lang="en">Home of Pakistan Sports</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220140000 +0500" stop="20261220173000 +0500" channel="PTVSports.pk">
     <title lang="en">WU19 Asia Cup: Final - Cricket</title>
     <desc lang="en">ACC Women's Under-19 T20 Asia Cup 2026: ICC Academy Ground No 2, Dubai</desc>
     <category lang="en">Sports</category>
     <category lang="en">ACC Women's Under-19 T20 Asia Cup 2026</category>
   </programme>
-  <programme start="20261220173000 +0500" stop="20261221131500 +0500" channel="PTVSports.pk">
+  <programme start="20261220173000 +0500" stop="20261221053000 +0500" channel="PTVSports.pk">
+    <title lang="en">Regular programming on PTV Sports</title>
+    <desc lang="en">Home of Pakistan Sports</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221053000 +0500" stop="20261221123000 +0500" channel="PTVSports.pk">
+    <title lang="en">Australia v New Zealand - 2nd Test Day 5 - Ten Sports Feed - Cricket</title>
+    <desc lang="en">New Zealand Tour Of Australia 2026: Adelaide Oval, Adelaide</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">New Zealand Tour Of Australia 2026</category>
+  </programme>
+  <programme start="20261221123000 +0500" stop="20261221131500 +0500" channel="PTVSports.pk">
     <title lang="en">Regular programming on PTV Sports</title>
     <desc lang="en">Home of Pakistan Sports</desc>
     <category lang="en">Sports</category>
@@ -1575,7 +1642,18 @@
     <category lang="en">Sports</category>
     <category lang="en">Big Bash League Season 16 - 2026</category>
   </programme>
-  <programme start="20261224162500 +0500" stop="20261226120500 +0500" channel="PTVSports.pk">
+  <programme start="20261224162500 +0500" stop="20261226043000 +0500" channel="PTVSports.pk">
+    <title lang="en">Regular programming on PTV Sports</title>
+    <desc lang="en">Home of Pakistan Sports</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261226043000 +0500" stop="20261226113000 +0500" channel="PTVSports.pk">
+    <title lang="en">Australia v New Zealand - 3rd Test Day 1 - Ten Sports Feed - Cricket</title>
+    <desc lang="en">New Zealand Tour Of Australia 2026: Melbourne Cricket Ground, Melbourne</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">New Zealand Tour Of Australia 2026</category>
+  </programme>
+  <programme start="20261226113000 +0500" stop="20261226120500 +0500" channel="PTVSports.pk">
     <title lang="en">Regular programming on PTV Sports</title>
     <desc lang="en">Home of Pakistan Sports</desc>
     <category lang="en">Sports</category>
@@ -1592,7 +1670,18 @@
     <category lang="en">Sports</category>
     <category lang="en">Big Bash League Season 16 - 2026</category>
   </programme>
-  <programme start="20261226182500 +0500" stop="20261227131500 +0500" channel="PTVSports.pk">
+  <programme start="20261226182500 +0500" stop="20261227043000 +0500" channel="PTVSports.pk">
+    <title lang="en">Regular programming on PTV Sports</title>
+    <desc lang="en">Home of Pakistan Sports</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261227043000 +0500" stop="20261227113000 +0500" channel="PTVSports.pk">
+    <title lang="en">Australia v New Zealand - 3rd Test Day 2 - Ten Sports Feed - Cricket</title>
+    <desc lang="en">New Zealand Tour Of Australia 2026: Melbourne Cricket Ground, Melbourne</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">New Zealand Tour Of Australia 2026</category>
+  </programme>
+  <programme start="20261227113000 +0500" stop="20261227131500 +0500" channel="PTVSports.pk">
     <title lang="en">Regular programming on PTV Sports</title>
     <desc lang="en">Home of Pakistan Sports</desc>
     <category lang="en">Sports</category>
@@ -1603,7 +1692,18 @@
     <category lang="en">Sports</category>
     <category lang="en">Big Bash League Season 16 - 2026</category>
   </programme>
-  <programme start="20261227162500 +0500" stop="20261228131500 +0500" channel="PTVSports.pk">
+  <programme start="20261227162500 +0500" stop="20261228043000 +0500" channel="PTVSports.pk">
+    <title lang="en">Regular programming on PTV Sports</title>
+    <desc lang="en">Home of Pakistan Sports</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261228043000 +0500" stop="20261228113000 +0500" channel="PTVSports.pk">
+    <title lang="en">Australia v New Zealand - 3rd Test Day 3 - Ten Sports Feed - Cricket</title>
+    <desc lang="en">New Zealand Tour Of Australia 2026: Melbourne Cricket Ground, Melbourne</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">New Zealand Tour Of Australia 2026</category>
+  </programme>
+  <programme start="20261228113000 +0500" stop="20261228131500 +0500" channel="PTVSports.pk">
     <title lang="en">Regular programming on PTV Sports</title>
     <desc lang="en">Home of Pakistan Sports</desc>
     <category lang="en">Sports</category>
@@ -1614,7 +1714,18 @@
     <category lang="en">Sports</category>
     <category lang="en">Big Bash League Season 16 - 2026</category>
   </programme>
-  <programme start="20261228162500 +0500" stop="20261229131500 +0500" channel="PTVSports.pk">
+  <programme start="20261228162500 +0500" stop="20261229043000 +0500" channel="PTVSports.pk">
+    <title lang="en">Regular programming on PTV Sports</title>
+    <desc lang="en">Home of Pakistan Sports</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261229043000 +0500" stop="20261229113000 +0500" channel="PTVSports.pk">
+    <title lang="en">Australia v New Zealand - 3rd Test Day 4 - Ten Sports Feed - Cricket</title>
+    <desc lang="en">New Zealand Tour Of Australia 2026: Melbourne Cricket Ground, Melbourne</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">New Zealand Tour Of Australia 2026</category>
+  </programme>
+  <programme start="20261229113000 +0500" stop="20261229131500 +0500" channel="PTVSports.pk">
     <title lang="en">Regular programming on PTV Sports</title>
     <desc lang="en">Home of Pakistan Sports</desc>
     <category lang="en">Sports</category>
@@ -1625,7 +1736,18 @@
     <category lang="en">Sports</category>
     <category lang="en">Big Bash League Season 16 - 2026</category>
   </programme>
-  <programme start="20261229162500 +0500" stop="20261230131500 +0500" channel="PTVSports.pk">
+  <programme start="20261229162500 +0500" stop="20261230043000 +0500" channel="PTVSports.pk">
+    <title lang="en">Regular programming on PTV Sports</title>
+    <desc lang="en">Home of Pakistan Sports</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261230043000 +0500" stop="20261230113000 +0500" channel="PTVSports.pk">
+    <title lang="en">Australia v New Zealand - 3rd Test Day 5 - Ten Sports Feed - Cricket</title>
+    <desc lang="en">New Zealand Tour Of Australia 2026: Melbourne Cricket Ground, Melbourne</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">New Zealand Tour Of Australia 2026</category>
+  </programme>
+  <programme start="20261230113000 +0500" stop="20261230131500 +0500" channel="PTVSports.pk">
     <title lang="en">Regular programming on PTV Sports</title>
     <desc lang="en">Home of Pakistan Sports</desc>
     <category lang="en">Sports</category>
@@ -1691,7 +1813,18 @@
     <category lang="en">Sports</category>
     <category lang="en">Big Bash League Season 16 - 2026</category>
   </programme>
-  <programme start="20270103162500 +0500" stop="20270104120500 +0500" channel="PTVSports.pk">
+  <programme start="20270103162500 +0500" stop="20270104043000 +0500" channel="PTVSports.pk">
+    <title lang="en">Regular programming on PTV Sports</title>
+    <desc lang="en">Home of Pakistan Sports</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270104043000 +0500" stop="20270104113000 +0500" channel="PTVSports.pk">
+    <title lang="en">Australia v New Zealand - 4th Test Day 1 - Ten Sports Feed - Cricket</title>
+    <desc lang="en">New Zealand Tour Of Australia 2026: Sydney Cricket Ground, Sydney</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">New Zealand Tour Of Australia 2026</category>
+  </programme>
+  <programme start="20270104113000 +0500" stop="20270104120500 +0500" channel="PTVSports.pk">
     <title lang="en">Regular programming on PTV Sports</title>
     <desc lang="en">Home of Pakistan Sports</desc>
     <category lang="en">Sports</category>
@@ -1708,7 +1841,18 @@
     <category lang="en">Sports</category>
     <category lang="en">Big Bash League Season 16 - 2026</category>
   </programme>
-  <programme start="20270104182500 +0500" stop="20270105131500 +0500" channel="PTVSports.pk">
+  <programme start="20270104182500 +0500" stop="20270105043000 +0500" channel="PTVSports.pk">
+    <title lang="en">Regular programming on PTV Sports</title>
+    <desc lang="en">Home of Pakistan Sports</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270105043000 +0500" stop="20270105113000 +0500" channel="PTVSports.pk">
+    <title lang="en">Australia v New Zealand - 4th Test Day 2 - Ten Sports Feed - Cricket</title>
+    <desc lang="en">New Zealand Tour Of Australia 2026: Sydney Cricket Ground, Sydney</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">New Zealand Tour Of Australia 2026</category>
+  </programme>
+  <programme start="20270105113000 +0500" stop="20270105131500 +0500" channel="PTVSports.pk">
     <title lang="en">Regular programming on PTV Sports</title>
     <desc lang="en">Home of Pakistan Sports</desc>
     <category lang="en">Sports</category>
@@ -1719,7 +1863,18 @@
     <category lang="en">Sports</category>
     <category lang="en">Big Bash League Season 16 - 2026</category>
   </programme>
-  <programme start="20270105162500 +0500" stop="20270106131500 +0500" channel="PTVSports.pk">
+  <programme start="20270105162500 +0500" stop="20270106043000 +0500" channel="PTVSports.pk">
+    <title lang="en">Regular programming on PTV Sports</title>
+    <desc lang="en">Home of Pakistan Sports</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270106043000 +0500" stop="20270106113000 +0500" channel="PTVSports.pk">
+    <title lang="en">Australia v New Zealand - 4th Test Day 3 - Ten Sports Feed - Cricket</title>
+    <desc lang="en">New Zealand Tour Of Australia 2026: Sydney Cricket Ground, Sydney</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">New Zealand Tour Of Australia 2026</category>
+  </programme>
+  <programme start="20270106113000 +0500" stop="20270106131500 +0500" channel="PTVSports.pk">
     <title lang="en">Regular programming on PTV Sports</title>
     <desc lang="en">Home of Pakistan Sports</desc>
     <category lang="en">Sports</category>
@@ -1730,7 +1885,18 @@
     <category lang="en">Sports</category>
     <category lang="en">Big Bash League Season 16 - 2026</category>
   </programme>
-  <programme start="20270106162500 +0500" stop="20270107131500 +0500" channel="PTVSports.pk">
+  <programme start="20270106162500 +0500" stop="20270107043000 +0500" channel="PTVSports.pk">
+    <title lang="en">Regular programming on PTV Sports</title>
+    <desc lang="en">Home of Pakistan Sports</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270107043000 +0500" stop="20270107113000 +0500" channel="PTVSports.pk">
+    <title lang="en">Australia v New Zealand - 4th Test Day 4 - Ten Sports Feed - Cricket</title>
+    <desc lang="en">New Zealand Tour Of Australia 2026: Sydney Cricket Ground, Sydney</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">New Zealand Tour Of Australia 2026</category>
+  </programme>
+  <programme start="20270107113000 +0500" stop="20270107131500 +0500" channel="PTVSports.pk">
     <title lang="en">Regular programming on PTV Sports</title>
     <desc lang="en">Home of Pakistan Sports</desc>
     <category lang="en">Sports</category>
@@ -1741,7 +1907,18 @@
     <category lang="en">Sports</category>
     <category lang="en">Big Bash League Season 16 - 2026</category>
   </programme>
-  <programme start="20270107162500 +0500" stop="20270108131500 +0500" channel="PTVSports.pk">
+  <programme start="20270107162500 +0500" stop="20270108043000 +0500" channel="PTVSports.pk">
+    <title lang="en">Regular programming on PTV Sports</title>
+    <desc lang="en">Home of Pakistan Sports</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270108043000 +0500" stop="20270108113000 +0500" channel="PTVSports.pk">
+    <title lang="en">Australia v New Zealand - 4th Test Day 5 - Ten Sports Feed - Cricket</title>
+    <desc lang="en">New Zealand Tour Of Australia 2026: Sydney Cricket Ground, Sydney</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">New Zealand Tour Of Australia 2026</category>
+  </programme>
+  <programme start="20270108113000 +0500" stop="20270108131500 +0500" channel="PTVSports.pk">
     <title lang="en">Regular programming on PTV Sports</title>
     <desc lang="en">Home of Pakistan Sports</desc>
     <category lang="en">Sports</category>
@@ -2113,7 +2290,7 @@
   </programme>
   <programme start="20261208000000 +0500" stop="20261208193000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208193000 +0500" stop="20261208230000 +0500" channel="GeoSuper.pk">
@@ -2124,7 +2301,7 @@
   </programme>
   <programme start="20261208230000 +0500" stop="20261209193000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261209193000 +0500" stop="20261209230000 +0500" channel="GeoSuper.pk">
@@ -2135,7 +2312,7 @@
   </programme>
   <programme start="20261209230000 +0500" stop="20261210193000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261210193000 +0500" stop="20261210230000 +0500" channel="GeoSuper.pk">
@@ -2146,7 +2323,7 @@
   </programme>
   <programme start="20261210230000 +0500" stop="20261211193000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211193000 +0500" stop="20261211230000 +0500" channel="GeoSuper.pk">
@@ -2157,7 +2334,7 @@
   </programme>
   <programme start="20261211230000 +0500" stop="20261212200000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212200000 +0500" stop="20261212220000 +0500" channel="GeoSuper.pk">
@@ -2168,7 +2345,7 @@
   </programme>
   <programme start="20261212220000 +0500" stop="20261212223000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212223000 +0500" stop="20261213003000 +0500" channel="GeoSuper.pk">
@@ -2179,7 +2356,7 @@
   </programme>
   <programme start="20261213003000 +0500" stop="20261213150000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213150000 +0500" stop="20261213183000 +0500" channel="GeoSuper.pk">
@@ -2190,7 +2367,7 @@
   </programme>
   <programme start="20261213183000 +0500" stop="20261213190000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213190000 +0500" stop="20261213210000 +0500" channel="GeoSuper.pk">
@@ -2201,7 +2378,7 @@
   </programme>
   <programme start="20261213210000 +0500" stop="20261213213000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213213000 +0500" stop="20261213233000 +0500" channel="GeoSuper.pk">
@@ -2212,7 +2389,7 @@
   </programme>
   <programme start="20261213233000 +0500" stop="20261214000000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214000000 +0500" stop="20261214020000 +0500" channel="GeoSuper.pk">
@@ -2223,7 +2400,7 @@
   </programme>
   <programme start="20261214020000 +0500" stop="20261214193000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214193000 +0500" stop="20261214230000 +0500" channel="GeoSuper.pk">
@@ -2234,7 +2411,7 @@
   </programme>
   <programme start="20261214230000 +0500" stop="20261215010000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215010000 +0500" stop="20261215030000 +0500" channel="GeoSuper.pk">
@@ -2245,7 +2422,7 @@
   </programme>
   <programme start="20261215030000 +0500" stop="20261216193000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216193000 +0500" stop="20261216230000 +0500" channel="GeoSuper.pk">
@@ -2256,7 +2433,7 @@
   </programme>
   <programme start="20261216230000 +0500" stop="20261217193000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217193000 +0500" stop="20261217230000 +0500" channel="GeoSuper.pk">
@@ -2267,7 +2444,7 @@
   </programme>
   <programme start="20261217230000 +0500" stop="20261218193000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218193000 +0500" stop="20261218230000 +0500" channel="GeoSuper.pk">
@@ -2278,7 +2455,7 @@
   </programme>
   <programme start="20261218230000 +0500" stop="20261219003000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219003000 +0500" stop="20261219023000 +0500" channel="GeoSuper.pk">
@@ -2289,7 +2466,7 @@
   </programme>
   <programme start="20261219023000 +0500" stop="20261219173000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219173000 +0500" stop="20261219193000 +0500" channel="GeoSuper.pk">
@@ -2300,7 +2477,7 @@
   </programme>
   <programme start="20261219193000 +0500" stop="20261219200000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219200000 +0500" stop="20261219220000 +0500" channel="GeoSuper.pk">
@@ -2311,7 +2488,7 @@
   </programme>
   <programme start="20261219220000 +0500" stop="20261219223000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219223000 +0500" stop="20261220003000 +0500" channel="GeoSuper.pk">
@@ -2322,7 +2499,7 @@
   </programme>
   <programme start="20261220003000 +0500" stop="20261220190000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220190000 +0500" stop="20261220210000 +0500" channel="GeoSuper.pk">
@@ -2333,7 +2510,7 @@
   </programme>
   <programme start="20261220210000 +0500" stop="20261220213000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220213000 +0500" stop="20261220233000 +0500" channel="GeoSuper.pk">
@@ -2344,7 +2521,7 @@
   </programme>
   <programme start="20261220233000 +0500" stop="20261222010000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261222010000 +0500" stop="20261222030000 +0500" channel="GeoSuper.pk">
@@ -2355,7 +2532,7 @@
   </programme>
   <programme start="20261222030000 +0500" stop="20261226173000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261226173000 +0500" stop="20261226193000 +0500" channel="GeoSuper.pk">
@@ -2366,7 +2543,7 @@
   </programme>
   <programme start="20261226193000 +0500" stop="20261226200000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261226200000 +0500" stop="20261226220000 +0500" channel="GeoSuper.pk">
@@ -2377,7 +2554,7 @@
   </programme>
   <programme start="20261226220000 +0500" stop="20261226223000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261226223000 +0500" stop="20261227003000 +0500" channel="GeoSuper.pk">
@@ -2388,7 +2565,7 @@
   </programme>
   <programme start="20261227003000 +0500" stop="20261227010000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261227010000 +0500" stop="20261227030000 +0500" channel="GeoSuper.pk">
@@ -2399,7 +2576,7 @@
   </programme>
   <programme start="20261227030000 +0500" stop="20261227190000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261227190000 +0500" stop="20261227210000 +0500" channel="GeoSuper.pk">
@@ -2410,7 +2587,7 @@
   </programme>
   <programme start="20261227210000 +0500" stop="20261227213000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261227213000 +0500" stop="20261227233000 +0500" channel="GeoSuper.pk">
@@ -2421,7 +2598,7 @@
   </programme>
   <programme start="20261227233000 +0500" stop="20261228000000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261228000000 +0500" stop="20261228020000 +0500" channel="GeoSuper.pk">
@@ -2432,7 +2609,7 @@
   </programme>
   <programme start="20261228020000 +0500" stop="20261230011500 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261230011500 +0500" stop="20261230031500 +0500" channel="GeoSuper.pk">
@@ -2443,7 +2620,7 @@
   </programme>
   <programme start="20261230031500 +0500" stop="20261231011500 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261231011500 +0500" stop="20261231031500 +0500" channel="GeoSuper.pk">
@@ -2454,7 +2631,7 @@
   </programme>
   <programme start="20261231031500 +0500" stop="20270102010000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270102010000 +0500" stop="20270102030000 +0500" channel="GeoSuper.pk">
@@ -2465,7 +2642,7 @@
   </programme>
   <programme start="20270102030000 +0500" stop="20270102173000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270102173000 +0500" stop="20270102193000 +0500" channel="GeoSuper.pk">
@@ -2476,7 +2653,7 @@
   </programme>
   <programme start="20270102193000 +0500" stop="20270102200000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270102200000 +0500" stop="20270102220000 +0500" channel="GeoSuper.pk">
@@ -2487,7 +2664,7 @@
   </programme>
   <programme start="20270102220000 +0500" stop="20270102223000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270102223000 +0500" stop="20270103003000 +0500" channel="GeoSuper.pk">
@@ -2498,7 +2675,7 @@
   </programme>
   <programme start="20270103003000 +0500" stop="20270103190000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270103190000 +0500" stop="20270103210000 +0500" channel="GeoSuper.pk">
@@ -2509,7 +2686,7 @@
   </programme>
   <programme start="20270103210000 +0500" stop="20270103213000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270103213000 +0500" stop="20270103233000 +0500" channel="GeoSuper.pk">
@@ -2520,7 +2697,7 @@
   </programme>
   <programme start="20270103233000 +0500" stop="20270106003000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270106003000 +0500" stop="20270106023000 +0500" channel="GeoSuper.pk">
@@ -2531,7 +2708,7 @@
   </programme>
   <programme start="20270106023000 +0500" stop="20270107011500 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270107011500 +0500" stop="20270107031500 +0500" channel="GeoSuper.pk">
@@ -2542,7 +2719,7 @@
   </programme>
   <programme start="20270107031500 +0500" stop="20270108010000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270108010000 +0500" stop="20270108030000 +0500" channel="GeoSuper.pk">
@@ -2553,7 +2730,7 @@
   </programme>
   <programme start="20270108030000 +0500" stop="20270109193000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270109193000 +0500" stop="20270109213000 +0500" channel="GeoSuper.pk">
@@ -2564,7 +2741,7 @@
   </programme>
   <programme start="20270109213000 +0500" stop="20270114003000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270114003000 +0500" stop="20270114023000 +0500" channel="GeoSuper.pk">
@@ -2575,7 +2752,7 @@
   </programme>
   <programme start="20270114023000 +0500" stop="20270116173000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270116173000 +0500" stop="20270116193000 +0500" channel="GeoSuper.pk">
@@ -2586,7 +2763,7 @@
   </programme>
   <programme start="20270116193000 +0500" stop="20270116200000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270116200000 +0500" stop="20270116220000 +0500" channel="GeoSuper.pk">
@@ -2597,7 +2774,7 @@
   </programme>
   <programme start="20270116220000 +0500" stop="20270116223000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270116223000 +0500" stop="20270117003000 +0500" channel="GeoSuper.pk">
@@ -2608,7 +2785,7 @@
   </programme>
   <programme start="20270117003000 +0500" stop="20270117010000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270117010000 +0500" stop="20270117023000 +0500" channel="GeoSuper.pk">
@@ -2619,7 +2796,7 @@
   </programme>
   <programme start="20270117023000 +0500" stop="20270117190000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270117190000 +0500" stop="20270117210000 +0500" channel="GeoSuper.pk">
@@ -2630,7 +2807,7 @@
   </programme>
   <programme start="20270117210000 +0500" stop="20270117213000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270117213000 +0500" stop="20270117233000 +0500" channel="GeoSuper.pk">
@@ -2641,7 +2818,7 @@
   </programme>
   <programme start="20270117233000 +0500" stop="20270119010000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270119010000 +0500" stop="20270119030000 +0500" channel="GeoSuper.pk">
@@ -2652,7 +2829,7 @@
   </programme>
   <programme start="20270119030000 +0500" stop="20270121083000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270121083000 +0500" stop="20270121120000 +0500" channel="GeoSuper.pk">
@@ -2663,7 +2840,7 @@
   </programme>
   <programme start="20270121120000 +0500" stop="20270121124500 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270121124500 +0500" stop="20270121161500 +0500" channel="GeoSuper.pk">
@@ -2674,7 +2851,7 @@
   </programme>
   <programme start="20270121161500 +0500" stop="20270122083000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270122083000 +0500" stop="20270122120000 +0500" channel="GeoSuper.pk">
@@ -2685,7 +2862,7 @@
   </programme>
   <programme start="20270122120000 +0500" stop="20270122123000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270122123000 +0500" stop="20270122160000 +0500" channel="GeoSuper.pk">
@@ -2696,7 +2873,7 @@
   </programme>
   <programme start="20270122160000 +0500" stop="20270123083000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270123083000 +0500" stop="20270123120000 +0500" channel="GeoSuper.pk">
@@ -2707,7 +2884,7 @@
   </programme>
   <programme start="20270123120000 +0500" stop="20270123123000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270123123000 +0500" stop="20270123160000 +0500" channel="GeoSuper.pk">
@@ -2718,7 +2895,7 @@
   </programme>
   <programme start="20270123160000 +0500" stop="20270123200000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270123200000 +0500" stop="20270123220000 +0500" channel="GeoSuper.pk">
@@ -2729,7 +2906,7 @@
   </programme>
   <programme start="20270123220000 +0500" stop="20270123223000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270123223000 +0500" stop="20270124003000 +0500" channel="GeoSuper.pk">
@@ -2740,7 +2917,7 @@
   </programme>
   <programme start="20270124003000 +0500" stop="20270124010000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270124010000 +0500" stop="20270124030000 +0500" channel="GeoSuper.pk">
@@ -2751,7 +2928,7 @@
   </programme>
   <programme start="20270124030000 +0500" stop="20270124084500 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270124084500 +0500" stop="20270124121500 +0500" channel="GeoSuper.pk">
@@ -2762,7 +2939,7 @@
   </programme>
   <programme start="20270124121500 +0500" stop="20270124123000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270124123000 +0500" stop="20270124160000 +0500" channel="GeoSuper.pk">
@@ -2773,7 +2950,7 @@
   </programme>
   <programme start="20270124160000 +0500" stop="20270124190000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270124190000 +0500" stop="20270124210000 +0500" channel="GeoSuper.pk">
@@ -2784,7 +2961,7 @@
   </programme>
   <programme start="20270124210000 +0500" stop="20270124213000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270124213000 +0500" stop="20270124233000 +0500" channel="GeoSuper.pk">
@@ -2795,7 +2972,7 @@
   </programme>
   <programme start="20270124233000 +0500" stop="20270125084500 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270125084500 +0500" stop="20270125121500 +0500" channel="GeoSuper.pk">
@@ -2806,7 +2983,7 @@
   </programme>
   <programme start="20270125121500 +0500" stop="20270125124500 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270125124500 +0500" stop="20270125161500 +0500" channel="GeoSuper.pk">
@@ -2817,7 +2994,7 @@
   </programme>
   <programme start="20270125161500 +0500" stop="20270126010000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270126010000 +0500" stop="20270126030000 +0500" channel="GeoSuper.pk">
@@ -2828,7 +3005,7 @@
   </programme>
   <programme start="20270126030000 +0500" stop="20270126083000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270126083000 +0500" stop="20270126120000 +0500" channel="GeoSuper.pk">
@@ -2839,7 +3016,7 @@
   </programme>
   <programme start="20270126120000 +0500" stop="20270126124500 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270126124500 +0500" stop="20270126161500 +0500" channel="GeoSuper.pk">
@@ -2850,7 +3027,7 @@
   </programme>
   <programme start="20270126161500 +0500" stop="20270127084500 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270127084500 +0500" stop="20270127121500 +0500" channel="GeoSuper.pk">
@@ -2861,7 +3038,7 @@
   </programme>
   <programme start="20270127121500 +0500" stop="20270128084500 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270128084500 +0500" stop="20270128121500 +0500" channel="GeoSuper.pk">
@@ -2872,7 +3049,7 @@
   </programme>
   <programme start="20270128121500 +0500" stop="20270128124500 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270128124500 +0500" stop="20270128161500 +0500" channel="GeoSuper.pk">
@@ -2883,7 +3060,7 @@
   </programme>
   <programme start="20270128161500 +0500" stop="20270129083000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270129083000 +0500" stop="20270129120000 +0500" channel="GeoSuper.pk">
@@ -2894,7 +3071,7 @@
   </programme>
   <programme start="20270129120000 +0500" stop="20270129123000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270129123000 +0500" stop="20270129160000 +0500" channel="GeoSuper.pk">
@@ -2905,7 +3082,7 @@
   </programme>
   <programme start="20270129160000 +0500" stop="20270130083000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270130083000 +0500" stop="20270130120000 +0500" channel="GeoSuper.pk">
@@ -2916,7 +3093,7 @@
   </programme>
   <programme start="20270130120000 +0500" stop="20270130173000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270130173000 +0500" stop="20270130193000 +0500" channel="GeoSuper.pk">
@@ -2927,7 +3104,7 @@
   </programme>
   <programme start="20270130193000 +0500" stop="20270130200000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270130200000 +0500" stop="20270130220000 +0500" channel="GeoSuper.pk">
@@ -2938,7 +3115,7 @@
   </programme>
   <programme start="20270130220000 +0500" stop="20270130223000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270130223000 +0500" stop="20270131003000 +0500" channel="GeoSuper.pk">
@@ -2949,7 +3126,7 @@
   </programme>
   <programme start="20270131003000 +0500" stop="20270131190000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270131190000 +0500" stop="20270131210000 +0500" channel="GeoSuper.pk">
@@ -2960,7 +3137,7 @@
   </programme>
   <programme start="20270131210000 +0500" stop="20270131213000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270131213000 +0500" stop="20270131233000 +0500" channel="GeoSuper.pk">
@@ -2971,7 +3148,7 @@
   </programme>
   <programme start="20270131233000 +0500" stop="20270201000000 +0500" channel="GeoSuper.pk">
     <title lang="en">Regular programming on Geo Super</title>
-    <desc lang="en">Pakistan's First Sports Channel</desc>
+    <desc lang="en">Pakistan's 1st 24/7 Sports Channel</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208000000 +0500" stop="20261209130000 +0500" channel="ASports.pk">
